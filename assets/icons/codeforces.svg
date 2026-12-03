@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" role="img" aria-label="codeforces">
+  <rect x="1" y="1" width="42" height="42" rx="11" fill="#0c1220" stroke="#2d3d5c" stroke-width="1.1"/>
+  <rect x="8" y="1" width="28" height="1.5" rx="0.75" fill="#38bdf8" opacity="0.8"/>
+  <rect x="12.5" y="21" width="4.4" height="9.5" rx="1.2" fill="#fbbf24"/><rect x="19.8" y="13.5" width="4.4" height="17" rx="1.2" fill="#38bdf8"/><rect x="27.1" y="17.5" width="4.4" height="13" rx="1.2" fill="#fb7185"/>
+</svg>

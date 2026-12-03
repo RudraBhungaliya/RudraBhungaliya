@@ -1,149 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 246" width="100%" role="img">
-  
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="100%" role="img">
   <defs>
-    <pattern id="ted-dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65"/>
+    <pattern id="ted-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
     </pattern>
     <linearGradient id="ted-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090e1a"/>
-      <stop offset="100%" stop-color="#060a12"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#050810"/>
     </linearGradient>
-    <linearGradient id="ted-top-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ted-rail" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.8"/>
-      <stop offset="70%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#34d399" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="ted-glow-cyan" cx="20%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+    <radialGradient id="ted-g1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ted-glow-emerald" cx="85%" cy="85%" r="55%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    <radialGradient id="ted-g2" cx="88%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
-    <filter id="ted-softglow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="ted-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="245" rx="14" fill="url(#ted-bg)" stroke="#1e293b" stroke-width="1"/>
-  <rect x="1" y="1" width="878" height="244" rx="13" fill="url(#ted-dots)"/>
-  <rect x="1" y="1" width="878" height="244" rx="13" fill="url(#ted-glow-cyan)"/>
-  <rect x="1" y="1" width="878" height="244" rx="13" fill="url(#ted-glow-emerald)"/>
-  <rect x="40" y="0.5" width="800" height="1.5" fill="url(#ted-top-line)"/>
+  <rect x="0.5" y="0.5" width="879" height="289" rx="16" fill="url(#ted-bg)" stroke="#1b263b" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-dots)"/>
+  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-g1)"/>
+  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-g2)"/>
+  <rect x="48" y="0.5" width="784" height="1.8" fill="url(#ted-rail)"/>
   
-  <text x="28" y="30" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// workflow 03 · Ted</text>
-  <circle cx="596" cy="26" r="3.5" fill="#a78bfa">
+  <text x="26" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// project 03 · TED — real-time AI meeting copilot</text>
+  
+  <circle cx="549.9" cy="25" r="3.5" fill="#a78bfa">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="852" y="30" text-anchor="end" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Electron + Fastify WS + FastAPI runtime</text>
+  <text x="854" y="29" text-anchor="end" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Electron · Fastify · Redis · Deepgram · Prisma</text>
 
-  <!-- Forward audio stream (top of connector) -->
   
-  <path id="ted-f1" d="M 204,76 L 244,76" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#38bdf8" opacity="0" filter="url(#ted-softglow)">
+  <rect x="24" y="46" width="210" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="36" y="62" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">DESKTOP OVERLAY</text>
+  
+  <rect x="250" y="46" width="336" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="262" y="62" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">FASTIFY CONTROL PLANE (:4000)</text>
+  
+  <rect x="602" y="46" width="254" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#34d399" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="614" y="62" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">REALTIME AI RUNTIME (:8000)</text>
+
+  <!-- Bidirectional audio & token streams cleanly segmented through Redis -->
+  
+  <path id="td-up1" d="M 218,86 L 266,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0s"/>
-    <animateMotion dur="1.4s" begin="0s" repeatCount="indefinite" >
-      <mpath href="#ted-f1"/>
+    <animateMotion dur="1.3s" begin="0s" repeatCount="indefinite" >
+      <mpath href="#td-up1"/>
     </animateMotion>
   </circle>
   
-  <path id="ted-f2" d="M 420,76 L 460,76" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#38bdf8" opacity="0" filter="url(#ted-softglow)">
-    <set attributeName="opacity" to="1" begin="0.3s"/>
-    <animateMotion dur="1.4s" begin="0.3s" repeatCount="indefinite" >
-      <mpath href="#ted-f2"/>
-    </animateMotion>
-  </circle>
-  
-  <path id="ted-f3" d="M 636,76 L 676,76" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#38bdf8" opacity="0" filter="url(#ted-softglow)">
-    <set attributeName="opacity" to="1" begin="0.6s"/>
-    <animateMotion dur="1.4s" begin="0.6s" repeatCount="indefinite" >
-      <mpath href="#ted-f3"/>
-    </animateMotion>
-  </circle>
-
-  <!-- Return token stream (bottom of connector, reverse) -->
-  
-  <path id="ted-r3" d="M 636,94 L 676,94" fill="none" stroke="#34d399" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#34d399" opacity="0" filter="url(#ted-softglow)">
-    <set attributeName="opacity" to="1" begin="0.1s"/>
-    <animateMotion dur="1.4s" begin="0.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
-      <mpath href="#ted-r3"/>
-    </animateMotion>
-  </circle>
-  
-  <path id="ted-r2" d="M 420,94 L 460,94" fill="none" stroke="#34d399" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#34d399" opacity="0" filter="url(#ted-softglow)">
-    <set attributeName="opacity" to="1" begin="0.4s"/>
-    <animateMotion dur="1.4s" begin="0.4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
-      <mpath href="#ted-r2"/>
-    </animateMotion>
-  </circle>
-  
-  <path id="ted-r1" d="M 204,94 L 244,94" fill="none" stroke="#34d399" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#34d399" opacity="0" filter="url(#ted-softglow)">
-    <set attributeName="opacity" to="1" begin="0.7s"/>
-    <animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
-      <mpath href="#ted-r1"/>
-    </animateMotion>
-  </circle>
-
-  
-  <g>
-    <rect x="28" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="28" y="56" width="176" height="2.5" rx="1.2" fill="#38bdf8" opacity="0.85"/>
-    <text x="116.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Electron Overlay</text>
-    <text x="116.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">PCM audio + OCR</text>
-  </g>
-  
-  <g>
-    <rect x="244" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="244" y="56" width="176" height="2.5" rx="1.2" fill="#a78bfa" opacity="0.85"/>
-    <text x="332.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Fastify (:4000)</text>
-    <text x="332.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">WS gateway + quotas</text>
-  </g>
-  
-  <g>
-    <rect x="460" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="460" y="56" width="176" height="2.5" rx="1.2" fill="#fbbf24" opacity="0.85"/>
-    <text x="548.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Redis Pub/Sub</text>
-    <text x="548.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">chunked event bus</text>
-  </g>
-  
-  <g>
-    <rect x="676" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="676" y="56" width="176" height="2.5" rx="1.2" fill="#34d399" opacity="0.85"/>
-    <text x="764.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">FastAPI (:8000)</text>
-    <text x="764.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Deepgram + Gemini</text>
-  </g>
-
-  <!-- Persistence row -->
-  
-  <path id="ted-db" d="M 332,112 L 332,152" fill="none" stroke="#a78bfa" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#a78bfa" opacity="0" filter="url(#ted-softglow)">
+  <path id="td-up2" d="M 426,86 L 442,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.2s"/>
-    <animateMotion dur="1.8s" begin="0.2s" repeatCount="indefinite" >
-      <mpath href="#ted-db"/>
+    <animateMotion dur="0.9s" begin="0.2s" repeatCount="indefinite" >
+      <mpath href="#td-up2"/>
     </animateMotion>
   </circle>
   
+  <path id="td-up3" d="M 570,86 L 618,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.4s"/>
+    <animateMotion dur="1.2s" begin="0.4s" repeatCount="indefinite" >
+      <mpath href="#td-up3"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-up4" d="M 728,124 L 728,154" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.6s"/>
+    <animateMotion dur="1.3s" begin="0.6s" repeatCount="indefinite" >
+      <mpath href="#td-up4"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-dn3" d="M 570,106 L 618,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.1s"/>
+    <animateMotion dur="1.2s" begin="0.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+      <mpath href="#td-dn3"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-dn2" d="M 426,106 L 442,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.3s"/>
+    <animateMotion dur="0.9s" begin="0.3s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+      <mpath href="#td-dn2"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-dn1" d="M 218,106 L 266,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.5s"/>
+    <animateMotion dur="1.3s" begin="0.5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+      <mpath href="#td-dn1"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-db" d="M 346,124 L 346,154" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#a78bfa" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.4s"/>
+    <animateMotion dur="1.5s" begin="0.4s" repeatCount="indefinite" >
+      <mpath href="#td-db"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="td-ocr" d="M 129,154 L 129,124" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
+    <set attributeName="opacity" to="1" begin="0.3s"/>
+    <animateMotion dur="1.5s" begin="0.3s" repeatCount="indefinite" >
+      <mpath href="#td-ocr"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Left zone -->
+  
   <g>
-    <rect x="244" y="152" width="176" height="50" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="244" y="152" width="176" height="2.5" rx="1.2" fill="#a78bfa" opacity="0.85"/>
-    <text x="332.0" y="175" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PostgreSQL (Prisma)</text>
-    <text x="332.0" y="192" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">sessions · Razorpay</text>
+    <rect x="40" y="70" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="70" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="129.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Electron + Next.js</text>
+    <text x="129.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">click-through overlay</text>
+  </g>
+  
+  <g>
+    <rect x="40" y="154" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="154" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="129.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Audio + OCR Capture</text>
+    <text x="129.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">mic/sys PCM + Tesseract</text>
   </g>
 
-  <text x="460" y="176" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">──▶ upstream: PCM audio frames &amp; screen context</text>
-  <text x="460" y="195" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">◀── downstream: transcripts &amp; streamed LLM tokens</text>
-  <text x="28" y="228" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
-    decoupled Node/Fastify control plane &amp; stateless Python AI worker · quota-enforced sessions
+  <!-- Center zone -->
+  
+  <g>
+    <rect x="266" y="70" width="160" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="267" y="70" width="158" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="346.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">WS Gateway</text>
+    <text x="346.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">PCM &amp; token stream</text>
+  </g>
+  
+  <g>
+    <rect x="442" y="70" width="128" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="443" y="70" width="126" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
+    <text x="506.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Redis Pub/Sub</text>
+    <text x="506.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">session state bus</text>
+  </g>
+  
+  <g>
+    <rect x="266" y="154" width="304" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="267" y="154" width="302" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="418.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PostgreSQL (Prisma)</text>
+    <text x="418.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">transcripts · replay · Razorpay quotas</text>
+  </g>
+
+  <!-- Right zone -->
+  
+  <g>
+    <rect x="618" y="70" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="619" y="70" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="728.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Deepgram Multi-Channel</text>
+    <text x="728.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">streaming STT pipeline</text>
+  </g>
+  
+  <g>
+    <rect x="618" y="154" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="619" y="154" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="728.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Streaming LLM Engine</text>
+    <text x="728.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">token-level context answers</text>
+  </g>
+
+  <text x="26" y="268" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
+    independent mic + system audio streams · subscription quota enforcement · zero-latency overlay updates
   </text>
 
 </svg>

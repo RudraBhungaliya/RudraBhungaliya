@@ -1,148 +1,180 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 266" width="100%" role="img">
-  
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 308" width="100%" role="img">
   <defs>
-    <pattern id="jp-dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65"/>
+    <pattern id="jp-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
     </pattern>
     <linearGradient id="jp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090e1a"/>
-      <stop offset="100%" stop-color="#060a12"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#050810"/>
     </linearGradient>
-    <linearGradient id="jp-top-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="jp-rail" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.8"/>
-      <stop offset="70%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#34d399" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="jp-glow-cyan" cx="20%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+    <radialGradient id="jp-g1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="jp-glow-emerald" cx="85%" cy="85%" r="55%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    <radialGradient id="jp-g2" cx="88%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
-    <filter id="jp-softglow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="jp-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="265" rx="14" fill="url(#jp-bg)" stroke="#1e293b" stroke-width="1"/>
-  <rect x="1" y="1" width="878" height="264" rx="13" fill="url(#jp-dots)"/>
-  <rect x="1" y="1" width="878" height="264" rx="13" fill="url(#jp-glow-cyan)"/>
-  <rect x="1" y="1" width="878" height="264" rx="13" fill="url(#jp-glow-emerald)"/>
-  <rect x="40" y="0.5" width="800" height="1.5" fill="url(#jp-top-line)"/>
+  <rect x="0.5" y="0.5" width="879" height="307" rx="16" fill="url(#jp-bg)" stroke="#1b263b" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="306" rx="15" fill="url(#jp-dots)"/>
+  <rect x="1" y="1" width="878" height="306" rx="15" fill="url(#jp-g1)"/>
+  <rect x="1" y="1" width="878" height="306" rx="15" fill="url(#jp-g2)"/>
+  <rect x="48" y="0.5" width="784" height="1.8" fill="url(#jp-rail)"/>
   
-  <text x="28" y="30" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// workflow 02 · JobPilot</text>
-  <circle cx="578" cy="26" r="3.5" fill="#34d399">
+  <text x="26" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// project 02 · JobPilot — autonomous career agent</text>
+  
+  <circle cx="543.5" cy="25" r="3.5" fill="#34d399">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="852" y="30" text-anchor="end" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">LangGraph state graph · Playwright · HITL</text>
+  <text x="854" y="29" text-anchor="end" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Next.js 16 · Express 5 · LangGraph · Playwright</text>
 
-  <!-- Main horizontal pipeline -->
   
-  <path id="jp-1" d="M 204,84 L 244,84" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#38bdf8" opacity="0" filter="url(#jp-softglow)">
+  <rect x="24" y="46" width="176" height="214" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="36" y="62" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">CLIENT &amp; HITL</text>
+  
+  <rect x="216" y="46" width="404" height="214" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="228" y="62" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">ORCHESTRATION ENGINE (EXPRESS 5)</text>
+  
+  <rect x="636" y="46" width="220" height="214" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#34d399" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="648" y="62" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">EXECUTION &amp; ATS PORTALS</text>
+
+  <!-- Flows -->
+  
+  <path id="jp-1" d="M 184,98 L 234,98" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#jp-glow)">
     <set attributeName="opacity" to="1" begin="0s"/>
-    <animateMotion dur="1.7s" begin="0s" repeatCount="indefinite" >
+    <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" >
       <mpath href="#jp-1"/>
     </animateMotion>
   </circle>
   
-  <path id="jp-2" d="M 420,84 L 460,84" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#38bdf8" opacity="0" filter="url(#jp-softglow)">
-    <set attributeName="opacity" to="1" begin="0.5s"/>
-    <animateMotion dur="1.7s" begin="0.5s" repeatCount="indefinite" >
+  <path id="jp-2" d="M 398,98 L 434,98" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#a78bfa" opacity="0" filter="url(#jp-glow)">
+    <set attributeName="opacity" to="1" begin="0.3s"/>
+    <animateMotion dur="1.5s" begin="0.3s" repeatCount="indefinite" >
       <mpath href="#jp-2"/>
     </animateMotion>
   </circle>
   
-  <path id="jp-3" d="M 636,84 L 676,84" fill="none" stroke="#34d399" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#34d399" opacity="0" filter="url(#jp-softglow)">
-    <set attributeName="opacity" to="1" begin="1.0s"/>
-    <animateMotion dur="1.7s" begin="1.0s" repeatCount="indefinite" >
+  <path id="jp-3" d="M 598,98 L 654,98" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#jp-glow)">
+    <set attributeName="opacity" to="1" begin="0.6s"/>
+    <animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite" >
       <mpath href="#jp-3"/>
     </animateMotion>
   </circle>
-
   
-  <g>
-    <rect x="28" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="28" y="56" width="176" height="2.5" rx="1.2" fill="#38bdf8" opacity="0.85"/>
-    <text x="116.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">1. ATS Discovery</text>
-    <text x="116.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Greenhouse · Ashby · Lever</text>
-  </g>
-  
-  <g>
-    <rect x="244" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="244" y="56" width="176" height="2.5" rx="1.2" fill="#38bdf8" opacity="0.85"/>
-    <text x="332.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2. LangGraph Node</text>
-    <text x="332.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">cosine rank + tailoring</text>
-  </g>
-  
-  <g>
-    <rect x="460" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="460" y="56" width="176" height="2.5" rx="1.2" fill="#a78bfa" opacity="0.85"/>
-    <text x="548.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">3. Execution Pool</text>
-    <text x="548.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">API / Stealth Playwright</text>
-  </g>
-  
-  <g>
-    <rect x="676" y="56" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="676" y="56" width="176" height="2.5" rx="1.2" fill="#34d399" opacity="0.85"/>
-    <text x="764.0" y="79" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">4. Verified Receipt</text>
-    <text x="764.0" y="96" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">evidence-backed SUBMITTED</text>
-  </g>
-
-  <!-- HITL branch down from Execution Pool -->
-  
-  <path id="jp-hitl-down" d="M 510,112 L 510,162" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#fbbf24" opacity="0" filter="url(#jp-softglow)">
-    <set attributeName="opacity" to="1" begin="0.2s"/>
-    <animateMotion dur="1.9s" begin="0.2s" repeatCount="indefinite" >
-      <mpath href="#jp-hitl-down"/>
+  <path id="jp-4" d="M 746,126 L 746,164" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#jp-glow)">
+    <set attributeName="opacity" to="1" begin="0.9s"/>
+    <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite" >
+      <mpath href="#jp-4"/>
     </animateMotion>
   </circle>
-  <!-- HITL resume arrow to Receipt -->
   
-  <path id="jp-hitl-res" d="M 636,190 L 764,190 L 764,112" fill="none" stroke="#34d399" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#34d399" opacity="0" filter="url(#jp-softglow)">
-    <set attributeName="opacity" to="1" begin="0.8s"/>
-    <animateMotion dur="2.1s" begin="0.8s" repeatCount="indefinite" >
-      <mpath href="#jp-hitl-res"/>
-    </animateMotion>
-  </circle>
-  <!-- Candidate action into HITL -->
-  
-  <path id="jp-user" d="M 420,190 L 460,190" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-  <circle r="2.7" fill="#fbbf24" opacity="0" filter="url(#jp-softglow)">
+  <path id="jp-hitl" d="M 654,192 L 598,192" fill="none" stroke="#fbbf24" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#fbbf24" opacity="0" filter="url(#jp-glow)">
     <set attributeName="opacity" to="1" begin="0.4s"/>
     <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" >
-      <mpath href="#jp-user"/>
+      <mpath href="#jp-hitl"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="jp-hitl2" d="M 434,192 L 184,192" fill="none" stroke="#fbbf24" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#fbbf24" opacity="0" filter="url(#jp-glow)">
+    <set attributeName="opacity" to="1" begin="0.8s"/>
+    <animateMotion dur="2.0s" begin="0.8s" repeatCount="indefinite" >
+      <mpath href="#jp-hitl2"/>
+    </animateMotion>
+  </circle>
+  
+  <path id="jp-res" d="M 112,164 L 112,126" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <circle r="2.8" fill="#34d399" opacity="0" filter="url(#jp-glow)">
+    <set attributeName="opacity" to="1" begin="1.2s"/>
+    <animateMotion dur="1.5s" begin="1.2s" repeatCount="indefinite" >
+      <mpath href="#jp-res"/>
     </animateMotion>
   </circle>
 
+  <!-- Left zone -->
   
   <g>
-    <rect x="244" y="162" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="244" y="162" width="176" height="2.5" rx="1.2" fill="#fbbf24" opacity="0.85"/>
-    <text x="332.0" y="185" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Candidate Link</text>
-    <text x="332.0" y="202" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">JWT /checkpoint/:id</text>
+    <rect x="40" y="70" width="144" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="70" width="142" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="112.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Next.js Cockpit</text>
+    <text x="112.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">SSE live telemetry</text>
   </g>
   
   <g>
-    <rect x="460" y="162" width="176" height="56" rx="8" fill="#0e1525" stroke="#334155" stroke-width="1"/>
-    <rect x="460" y="162" width="176" height="2.5" rx="1.2" fill="#fbbf24" opacity="0.85"/>
-    <text x="548.0" y="185" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">HITL Pause Gate</text>
-    <text x="548.0" y="202" text-anchor="middle" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">CAPTCHA / 2FA / missing</text>
+    <rect x="40" y="164" width="144" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="164" width="142" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
+    <text x="112.0" y="187" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">HITL Portal</text>
+    <text x="112.0" y="204" text-anchor="middle" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">/checkpoint/:id</text>
   </g>
 
-  <!-- Status transition strip -->
-  <text x="28" y="244" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
-    DISCOVERED → TAILORING → SUBMITTING ⇄ WAITING_FOR_USER → SUBMITTED (no synthetic receipts)
+  <!-- Center zone -->
+  
+  <g>
+    <rect x="234" y="70" width="164" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="235" y="70" width="162" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="316.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">LangGraph Engine</text>
+    <text x="316.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">cosine rank + tailor</text>
+  </g>
+  
+  <g>
+    <rect x="434" y="70" width="164" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="435" y="70" width="162" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="516.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Queue &amp; Limiter</text>
+    <text x="516.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">3/hr token bucket</text>
+  </g>
+  
+  <g>
+    <rect x="234" y="164" width="164" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="235" y="164" width="162" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="316.0" y="187" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PostgreSQL 16</text>
+    <text x="316.0" y="204" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Prisma · state machine</text>
+  </g>
+  
+  <g>
+    <rect x="434" y="164" width="164" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="435" y="164" width="162" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
+    <text x="516.0" y="187" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Checkpoint + SMTP</text>
+    <text x="516.0" y="204" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">JWT action email</text>
+  </g>
+
+  <!-- Right zone -->
+  
+  <g>
+    <rect x="654" y="70" width="184" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="655" y="70" width="182" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="746.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Stealth Playwright</text>
+    <text x="746.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">API + DOM adapter pool</text>
+  </g>
+  
+  <g>
+    <rect x="654" y="164" width="184" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="655" y="164" width="182" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="746.0" y="187" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">ATS Receipt</text>
+    <text x="746.0" y="204" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Greenhouse · Ashby · Lever</text>
+  </g>
+
+  <text x="26" y="286" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
+    DISCOVERED → TAILORING → SUBMITTING ⇄ WAITING_FOR_USER → SUBMITTED · strict receipt verification
   </text>
 
 </svg>

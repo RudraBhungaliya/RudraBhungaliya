@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" role="img" aria-label="leetcode">
+  <rect x="1" y="1" width="42" height="42" rx="11" fill="#0c1220" stroke="#2d3d5c" stroke-width="1.1"/>
+  <rect x="8" y="1" width="28" height="1.5" rx="0.75" fill="#fbbf24" opacity="0.8"/>
+  <path d="M25.8 14.5l-7.2 7.2a2.6 2.6 0 000 3.7l4.6 4.6a2.6 2.6 0 003.7 0l2.1-2.1" fill="none" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round"/><path d="M18.2 17.5l3.5-3.5M21.2 23.5h8.3" fill="none" stroke="#f1f5f9" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

@@ -36,23 +36,22 @@
   <rect x="1" y="1" width="878" height="324" rx="15" fill="url(#dd-g2)"/>
   <rect x="48" y="0.5" width="784" height="1.8" fill="url(#dd-rail)"/>
   
-  <text x="26" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// project 01 · DeployDock — distributed PaaS</text>
+  <text x="26" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// project 03 · DeployDock — Distributed Deployment Platform</text>
   
-  <circle cx="581.7" cy="25" r="3.5" fill="#38bdf8">
+  <circle cx="562.6" cy="25" r="3.5" fill="#38bdf8">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="854" y="29" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Go · Kafka · ECS Fargate · Lambda · Caddy</text>
+  <text x="854" y="29" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Kafka Outbox · Go Runner · Redis · Socket.IO</text>
 
-  <!-- Zones -->
   
   <rect x="24" y="46" width="166" height="232" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
   <text x="36" y="62" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">INGRESS &amp; EDGE</text>
   
   <rect x="206" y="46" width="446" height="232" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
-  <text x="218" y="62" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">EC2 CONTROL PLANE · DOCKER COMPOSE</text>
+  <text x="218" y="62" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">DISTRIBUTED BUILD &amp; STREAMING CORE</text>
   
   <rect x="668" y="46" width="188" height="232" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#34d399" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
-  <text x="680" y="62" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">AWS SERVERLESS</text>
+  <text x="680" y="62" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">ISOLATED RUNNERS &amp; STORE</text>
 
   <!-- Flows routed through clean corridors -->
   
@@ -128,99 +127,98 @@
     </animateMotion>
   </circle>
 
-  <!-- Left zone: Ingress & Edge -->
+  <!-- Left zone -->
   
   <g>
     <rect x="38" y="70" width="136" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="39" y="70" width="134" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
-    <text x="106.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">GitHub Push</text>
-    <text x="106.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">HMAC webhook</text>
+    <text x="106.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">GitHub Webhook</text>
+    <text x="106.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">HMAC commit verify</text>
   </g>
   
   <g>
     <rect x="38" y="144" width="136" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="39" y="144" width="134" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
-    <text x="106.0" y="167" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Next.js Cockpit</text>
-    <text x="106.0" y="184" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">logs + deployments</text>
+    <text x="106.0" y="167" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Next.js Dashboard</text>
+    <text x="106.0" y="184" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">live log stream</text>
   </g>
   
   <g>
     <rect x="38" y="210" width="136" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="39" y="210" width="134" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
-    <text x="106.0" y="233" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Cloudflare + Caddy</text>
-    <text x="106.0" y="250" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">wildcard TLS</text>
+    <text x="106.0" y="233" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Caddy Proxy</text>
+    <text x="106.0" y="250" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">subdomain routing</text>
   </g>
 
-  <!-- Center zone: EC2 Control Plane -->
+  <!-- Center zone -->
   
   <g>
     <rect x="224" y="70" width="128" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="225" y="70" width="126" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
     <text x="288.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">API + Outbox</text>
-    <text x="288.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Node.js + MongoDB</text>
+    <text x="288.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">durable enqueue</text>
   </g>
   
   <g>
     <rect x="384" y="70" width="114" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="385" y="70" width="112" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
     <text x="441.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Apache Kafka</text>
-    <text x="441.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">durable queue</text>
+    <text x="441.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">ordered job queue</text>
   </g>
   
   <g>
     <rect x="384" y="142" width="118" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="385" y="142" width="116" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
-    <text x="443.0" y="165" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">ECS Worker</text>
-    <text x="443.0" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">idempotent launch</text>
+    <text x="443.0" y="165" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Build Worker</text>
+    <text x="443.0" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">idempotent dispatch</text>
   </g>
   
   <g>
     <rect x="224" y="142" width="128" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="225" y="142" width="126" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
     <text x="288.0" y="165" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">MongoDB</text>
-    <text x="288.0" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">state + versions</text>
+    <text x="288.0" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">atomic release state</text>
   </g>
   
   <g>
     <rect x="384" y="208" width="118" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="385" y="208" width="116" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
     <text x="443.0" y="231" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Redis Pub/Sub</text>
-    <text x="443.0" y="248" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">log fan-out</text>
+    <text x="443.0" y="248" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">stdout/stderr fan-out</text>
   </g>
   
   <g>
     <rect x="224" y="208" width="128" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="225" y="208" width="126" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
     <text x="288.0" y="231" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Logs &amp; Proxy</text>
-    <text x="288.0" y="248" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Socket.IO + SigV4</text>
+    <text x="288.0" y="248" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Socket.IO + routing</text>
   </g>
 
-  <!-- Right zone: AWS Serverless -->
+  <!-- Right zone -->
   
   <g>
     <rect x="684" y="70" width="156" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="685" y="70" width="154" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
-    <text x="762.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">ECS Fargate</text>
-    <text x="762.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Go builder · ECR</text>
+    <text x="762.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Go Build Runner</text>
+    <text x="762.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">ephemeral containers</text>
   </g>
   
   <g>
     <rect x="684" y="154" width="156" height="56" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="685" y="154" width="154" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
-    <text x="762.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Private S3 + Lambda</text>
-    <text x="762.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">ARM64 Web Functions</text>
+    <text x="762.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Versioned Store</text>
+    <text x="762.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">zero-downtime promote</text>
   </g>
   
   <g>
     <rect x="684" y="224" width="156" height="42" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="685" y="224" width="154" height="2.6" rx="1.3" fill="#64748b" opacity="0.9"/>
-    <text x="762.0" y="247" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">CloudWatch</text>
-    <text x="762.0" y="264" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">runtime telemetry</text>
+    <text x="762.0" y="247" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Health Probes</text>
+    <text x="762.0" y="264" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">rollback guard</text>
   </g>
 
-  <!-- Footer -->
   <text x="26" y="304" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
-    failed builds keep previous deployment live · atomic outbox → Kafka · private S3 assets signed via SigV4
+    durable outbox → Kafka → idempotent workers · atomic release promotion keeps healthy version live on failure
   </text>
 
 </svg>

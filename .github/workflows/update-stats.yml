@@ -1,0 +1,32 @@
+name: Update Competitive Programming Stats
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live Codeforces & LeetCode stats and regenerate SVG
+        run: python3 scripts/update_cp_stats.py
+
+      - name: Commit updated cp-telemetry.svg if changed
+        run: |
+          if ! git diff --quiet assets/cp-telemetry.svg; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/cp-telemetry.svg
+            git commit -m "chore: update live Codeforces & LeetCode telemetry"
+            git push
+          fi

@@ -65,6 +65,11 @@
       <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
+    <style>
+      .pillar { transition: transform 0.3s ease, filter 0.3s ease; }
+      .pillar:hover { filter: brightness(1.22); }
+      .hero-card:hover .core-ring { stroke-opacity: 0.9; }
+    </style>
   </defs>
 
   <g clip-path="url(#hero-clip)">
@@ -132,16 +137,18 @@
     <text x="25" y="14.5" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">SYSTEMS · PERFORMANCE · ALGORITHMS</text>
   </g>
 
-  <!-- Shimmering Gradient Title & Tag -->
+  <!-- Shimmering Gradient Title & @metarudra28 Handle -->
   <text x="28" y="82" fill="url(#hero-name-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.8">Rudra Bhungaliya</text>
-  <text x="342" y="82" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">build it out</text>
+  <text x="342" y="82" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">@metarudra28</text>
+  <text x="444" y="82" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">· build it out</text>
 
   <text x="28" y="112" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">
     Building backend systems, real-time pipelines, AI agents, and quantitative models.
   </text>
 
-  <!-- Right-side Kinetic 3D Orbital & Hexagonal Core -->
+  <!-- Right-side Kinetic 3D Orbital & Hexagonal Core (levitating hover motion) -->
   <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.6s" repeatCount="indefinite"/>
     <!-- Expanding sonar pulse rings -->
     <circle cx="770" cy="92" r="18" fill="none" stroke="#38bdf8" stroke-width="1">
       <animate attributeName="r" values="16;64" dur="3.2s" repeatCount="indefinite"/>
@@ -188,33 +195,45 @@
 
   <line x1="28" y1="140" x2="852" y2="140" stroke="#1b263b" stroke-width="1"/>
 
-  <!-- 4 crisp pillar cards -->
+  <!-- 4 crisp hovering/floating pillar cards -->
   <g transform="translate(28, 156)">
-    <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="1" y="0" width="194" height="2" rx="1" fill="#38bdf8" opacity="0.8"/>
-    <text x="14" y="20" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SYSTEMS</text>
-    <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
+    <g class="pillar">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+      <rect x="1" y="0" width="194" height="2" rx="1" fill="#38bdf8" opacity="0.85"/>
+      <text x="14" y="20" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SYSTEMS</text>
+      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
+    </g>
   </g>
 
   <g transform="translate(237, 156)">
-    <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="1" y="0" width="194" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
-    <text x="14" y="20" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">AI AGENTS &amp; PERFORMANCE</text>
-    <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Redis · Playwright</text>
+    <g class="pillar">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-1.05s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+      <rect x="1" y="0" width="194" height="2" rx="1" fill="#a78bfa" opacity="0.85"/>
+      <text x="14" y="20" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">AI AGENTS &amp; PERFORMANCE</text>
+      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Redis · Playwright</text>
+    </g>
   </g>
 
   <g transform="translate(446, 156)">
-    <rect x="0" y="0" width="212" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.8"/>
-    <text x="14" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">COMPETITIVE PROGRAMMING</text>
-    <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1666 · LC 2138 · 1500+ AC</text>
+    <g class="pillar">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-2.1s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="212" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+      <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.85"/>
+      <text x="14" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">COMPETITIVE PROGRAMMING</text>
+      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1666 · LC 2138 · 1500+ AC</text>
+    </g>
   </g>
 
   <g transform="translate(671, 156)">
-    <rect x="0" y="0" width="181" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="1" y="0" width="179" height="2" rx="1" fill="#34d399" opacity="0.8"/>
-    <text x="14" y="20" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">QUANTITATIVE ANALYSIS</text>
-    <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">WorldQuant Gold · #1500</text>
+    <g class="pillar">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-3.15s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="181" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+      <rect x="1" y="0" width="179" height="2" rx="1" fill="#34d399" opacity="0.85"/>
+      <text x="14" y="20" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">QUANTITATIVE ANALYSIS</text>
+      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">WorldQuant Gold · #1500</text>
+    </g>
   </g>
 
 </svg>

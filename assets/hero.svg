@@ -40,9 +40,9 @@
   <circle cx="28" cy="27" r="4" fill="#ef4444" opacity="0.85"/>
   <circle cx="43" cy="27" r="4" fill="#fbbf24" opacity="0.85"/>
   <circle cx="58" cy="27" r="4" fill="#34d399" opacity="0.85"/>
-  <text x="76" y="31" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">rudra@systems:~$</text>
-  <text x="195" y="31" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">cat profile.json</text>
-  <rect x="306" y="20" width="7" height="13" rx="1" fill="#38bdf8">
+  <text x="76" y="31" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">rudra28@Roodies-MacBook-Air ~/RudraBhungaliya %</text>
+  <text x="378" y="31" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">cat profile.json</text>
+  <rect x="486" y="20" width="7" height="13" rx="1" fill="#38bdf8">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
@@ -65,11 +65,11 @@
 
   <line x1="28" y1="128" x2="852" y2="128" stroke="#1b263b" stroke-width="1"/>
 
-  <!-- 4 crisp pillar cards promoting TypeScript, LangGraph, Distributed Systems, CP & Quant -->
+  <!-- 4 crisp pillar cards promoting System Design concepts, AI Agents, CP & Quant -->
   <g transform="translate(28, 144)">
     <rect x="0" y="0" width="196" height="46" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <text x="14" y="19" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">DISTRIBUTED SYSTEMS</text>
-    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">TypeScript · Kafka · Go · Queues</text>
+    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
   </g>
 
   <g transform="translate(237, 144)">

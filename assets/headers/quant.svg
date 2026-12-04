@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="100%" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" width="100%" role="img">
   <defs>
     <linearGradient id="h-quant-bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0c1324"/>
-      <stop offset="60%" stop-color="#080d18"/>
-      <stop offset="100%" stop-color="#060911"/>
+      <stop offset="0%" stop-color="#131f38"/>
+      <stop offset="55%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#070b14"/>
     </linearGradient>
     <linearGradient id="h-quant-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.9"/>
-      <stop offset="45%" stop-color="#a78bfa" stop-opacity="0.25"/>
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="51" rx="11" fill="url(#h-quant-bg)" stroke="#2d3d5c" stroke-width="1"/>
-  <!-- Left accent rail -->
-  <rect x="1" y="9" width="3.5" height="34" rx="1.75" fill="#a78bfa"/>
-  <!-- Index pill -->
-  <rect x="16" y="14" width="36" height="24" rx="6" fill="#0f192e" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.7"/>
-  <text x="34" y="30" text-anchor="middle" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">03</text>
-  <!-- Title -->
-  <text x="64" y="31" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">QUANTITATIVE ANALYSIS &amp; TELEMETRY</text>
+  <rect x="0.5" y="0.5" width="879" height="53" rx="11" fill="url(#h-quant-bg)" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.55"/>
+  <!-- Bold left accent rail -->
+  <rect x="1" y="8" width="4.5" height="38" rx="2.2" fill="#a78bfa"/>
+  <!-- High-contrast filled index badge -->
+  <rect x="16" y="13" width="38" height="28" rx="7" fill="#a78bfa"/>
+  <text x="35" y="31" text-anchor="middle" fill="#060a12" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800">03</text>
+  <!-- Crisp high-contrast title -->
+  <text x="68" y="32.5" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.6">QUANTITATIVE ANALYSIS &amp; TELEMETRY</text>
   <!-- Right subtitle + pulsing dot -->
-  <circle cx="600.3" cy="26" r="3" fill="#a78bfa">
+  <circle cx="600.3" cy="27" r="3.2" fill="#a78bfa">
     <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
   </circle>
-  <text x="858" y="30" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">WorldQuant Gold · Engineering Footprint</text>
-  <!-- Subtle bottom accent sweep -->
-  <rect x="16" y="50" width="848" height="1.2" fill="url(#h-quant-line)"/>
+  <text x="858" y="31" text-anchor="end" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" opacity="0.88">WorldQuant Gold · Engineering Footprint</text>
+  <!-- Bottom accent sweep -->
+  <rect x="16" y="52" width="848" height="1.5" fill="url(#h-quant-line)"/>
 </svg>

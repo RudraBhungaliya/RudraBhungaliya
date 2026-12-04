@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 44" width="100%" role="img">
   <defs>
     <linearGradient id="pt-dd-bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0e1628"/>
-      <stop offset="100%" stop-color="#070b14"/>
+      <stop offset="0%" stop-color="#111b30"/>
+      <stop offset="100%" stop-color="#080d18"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="43" rx="10" fill="url(#pt-dd-bg)" stroke="#2d3d5c" stroke-width="1"/>
-  <rect x="16" y="12" width="32" height="20" rx="5" fill="#091120" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.75"/>
-  <text x="32" y="25.5" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">01</text>
-  <text x="58" y="26.5" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">DeployDock</text>
-  <text x="148" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">— Distributed Deployment Platform</text>
-  <text x="860" y="25.5" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">REPO ↗</text>
+  <rect x="0.5" y="0.5" width="879" height="43" rx="10" fill="url(#pt-dd-bg)" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.45"/>
+  <rect x="14" y="11" width="34" height="22" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="31" y="26" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">P1</text>
+  <text x="58" y="27" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">DeployDock</text>
+  <text x="155" y="26.5" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">— Distributed Deployment Platform</text>
+  <text x="860" y="26" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">REPO ↗</text>
 </svg>

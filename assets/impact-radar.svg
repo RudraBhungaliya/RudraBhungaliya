@@ -44,7 +44,7 @@
   <circle cx="42" cy="62" r="3.5" fill="#ef4444" opacity="0.8"/>
   <circle cx="55" cy="62" r="3.5" fill="#fbbf24" opacity="0.8"/>
   <circle cx="68" cy="62" r="3.5" fill="#34d399" opacity="0.8"/>
-  <text x="86" y="66" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">rudra@quant:~# verified milestones</text>
+  <text x="86" y="66" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8">rudra28@Roodies-MacBook-Air ~ % milestones</text>
   <line x1="24" y1="78" x2="486" y2="78" stroke="#1b263b" stroke-width="1"/>
 
   <g transform="translate(40, 92)">
@@ -70,10 +70,10 @@
     <text x="30" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8">Kafka queues · LangGraph workflows · low-latency streaming</text>
   </g>
 
-  <!-- RIGHT: REAL CODEBASE & SYSTEMS FOOTPRINT (NO REDUNDANT CP GRAPH) -->
+  <!-- RIGHT: REAL CODEBASE & SYSTEMS FOOTPRINT (NO MB, NO REDUNDANT CP GRAPH) -->
   <rect x="502" y="44" width="354" height="230" rx="11" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
   <text x="520" y="66" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">Systems Footprint</text>
-  <text x="836" y="66" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">408 commits · 2.82 MB</text>
+  <text x="836" y="66" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">408 commits · 3 systems</text>
   <line x1="502" y1="78" x2="856" y2="78" stroke="#1b263b" stroke-width="1"/>
 
   <!-- Commit bars per shipped system -->

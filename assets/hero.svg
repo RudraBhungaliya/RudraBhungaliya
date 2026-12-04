@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 224" width="100%" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 228" width="100%" role="img">
   <defs>
     <pattern id="hero-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
@@ -30,48 +30,88 @@
       </feMerge>
     </filter>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="223" rx="16" fill="url(#hero-bg)" stroke="#1b263b" stroke-width="1"/>
-  <rect x="1" y="1" width="878" height="222" rx="15" fill="url(#hero-dots)"/>
-  <rect x="1" y="1" width="878" height="222" rx="15" fill="url(#hero-g1)"/>
-  <rect x="1" y="1" width="878" height="222" rx="15" fill="url(#hero-g2)"/>
+  <rect x="0.5" y="0.5" width="879" height="227" rx="16" fill="url(#hero-bg)" stroke="#1b263b" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="226" rx="15" fill="url(#hero-dots)"/>
+  <rect x="1" y="1" width="878" height="226" rx="15" fill="url(#hero-g1)"/>
+  <rect x="1" y="1" width="878" height="226" rx="15" fill="url(#hero-g2)"/>
   <rect x="48" y="0.5" width="784" height="1.8" fill="url(#hero-rail)"/>
   
   <defs>
-    <linearGradient id="hero-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="878" height="226" rx="15"/>
+    </clipPath>
+    <!-- Animated shimmering gradient for name -->
+    <linearGradient id="hero-name-grad" x1="-100%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="52%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+      <stop offset="30%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="78%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+      <animate attributeName="x1" values="-100%;100%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;300%" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="hero-scan" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="hero-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="hero-core-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-nebula" cx="78%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <!-- Ambient drifting starfield -->
-  <circle cx="140" cy="48" r="1.1" fill="#f1f5f9" opacity="0.35">
-    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="420" cy="64" r="1.2" fill="#38bdf8" opacity="0.4">
-    <animate attributeName="opacity" values="0.15;0.8;0.15" dur="4.1s" begin="0.7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="590" cy="42" r="1.0" fill="#34d399" opacity="0.35">
-    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="3.8s" begin="1.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="670" cy="126" r="1.2" fill="#a78bfa" opacity="0.4">
-    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.6s" begin="0.3s" repeatCount="indefinite"/>
-  </circle>
+  <g clip-path="url(#hero-clip)">
+    <!-- Soft nebula glow -->
+    <rect x="0" y="0" width="880" height="228" fill="url(#hero-nebula)"/>
 
-  <!-- Subtle horizontal scan beam across header -->
-  <rect x="28" y="88" width="620" height="1.2" fill="url(#hero-scan)">
-    <animate attributeName="opacity" values="0.15;0.7;0.15" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
+    <!-- Flowing background signal waves + moving light packets -->
+    <path id="hw-1" d="M -20,124 C 180,82 360,152 560,104 C 690,74 790,118 900,88" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.18"/>
+    <path id="hw-2" d="M -20,136 C 210,164 410,92 610,130 C 740,152 820,102 900,122" fill="none" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.16"/>
+    <path id="hw-3" d="M -20,76 C 220,108 420,44 640,78 C 760,96 830,60 900,72" fill="none" stroke="#34d399" stroke-width="0.9" stroke-opacity="0.14"/>
+
+    <circle r="2.6" fill="#38bdf8" filter="url(#hero-glow)" opacity="0.85">
+      <animateMotion dur="5.2s" begin="0s" repeatCount="indefinite"><mpath href="#hw-1"/></animateMotion>
+    </circle>
+    <circle r="2.2" fill="#34d399" filter="url(#hero-glow)" opacity="0.8">
+      <animateMotion dur="5.2s" begin="-2.6s" repeatCount="indefinite"><mpath href="#hw-1"/></animateMotion>
+    </circle>
+    <circle r="2.5" fill="#a78bfa" filter="url(#hero-glow)" opacity="0.8">
+      <animateMotion dur="6.4s" begin="-1.5s" repeatCount="indefinite"><mpath href="#hw-2"/></animateMotion>
+    </circle>
+    <circle r="2.2" fill="#fbbf24" filter="url(#hero-glow)" opacity="0.75">
+      <animateMotion dur="6.8s" begin="-3.2s" repeatCount="indefinite"><mpath href="#hw-3"/></animateMotion>
+    </circle>
+
+    <!-- Actively drifting ambient starfield -->
+    <circle cx="120" cy="140" r="1.3" fill="#38bdf8" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 24,-90; 0,0" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="310" cy="135" r="1.1" fill="#f1f5f9" opacity="0.45">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -18,-85; 0,0" dur="12s" begin="-4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.65;0.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="145" r="1.4" fill="#34d399" opacity="0.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 30,-95; 0,0" dur="15s" begin="-7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="132" r="1.2" fill="#a78bfa" opacity="0.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -22,-80; 0,0" dur="11s" begin="-2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Sweeping top laser pulse along header border -->
+    <rect x="-180" y="0.5" width="180" height="2" fill="url(#hero-sweep)" filter="url(#hero-glow)">
+      <animate attributeName="x" values="-180;880" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
   <!-- Top terminal strip -->
   <circle cx="28" cy="27" r="4" fill="#ef4444" opacity="0.85"/>
@@ -92,65 +132,85 @@
     <text x="25" y="14.5" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">SYSTEMS · PERFORMANCE · ALGORITHMS</text>
   </g>
 
-  <!-- Gradient Title & Tag -->
-  <text x="28" y="80" fill="url(#hero-name-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">Rudra Bhungaliya</text>
-  <text x="334" y="80" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">build it out</text>
+  <!-- Shimmering Gradient Title & Tag -->
+  <text x="28" y="82" fill="url(#hero-name-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.8">Rudra Bhungaliya</text>
+  <text x="342" y="82" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">build it out</text>
 
-  <text x="28" y="110" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <text x="28" y="112" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">
     Building backend systems, real-time pipelines, AI agents, and quantitative models.
   </text>
 
-  <!-- Right-side Kinetic Hexagonal Lattice Core (original systems/algo centerpiece) -->
+  <!-- Right-side Kinetic 3D Orbital & Hexagonal Core -->
   <g>
-    <circle cx="772" cy="92" r="58" fill="none" stroke="#2d3d5c" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.6"/>
-    <polygon points="824.0,92.0 798.0,137.0 746.0,137.0 720.0,92.0 746.0,47.0 798.0,47.0" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.55">
-      <animateTransform attributeName="transform" type="rotate" from="0 772 92" to="360 772 92" dur="26s" repeatCount="indefinite"/>
-    </polygon>
-    <polygon points="801.4,109.0 772.0,126.0 742.6,109.0 742.6,75.0 772.0,58.0 801.4,75.0" fill="none" stroke="#34d399" stroke-width="1.1" stroke-dasharray="4 4" opacity="0.6">
-      <animateTransform attributeName="transform" type="rotate" from="360 772 92" to="0 772 92" dur="18s" repeatCount="indefinite"/>
-    </polygon>
-    <!-- Orbiting data packets -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0 772 92" to="360 772 92" dur="7s" repeatCount="indefinite"/>
-      <circle cx="824" cy="92" r="3.4" fill="#38bdf8" filter="url(#hero-glow)"/>
-      <circle cx="746" cy="137" r="3.0" fill="#fbbf24" filter="url(#hero-glow)"/>
-    </g>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="360 772 92" to="0 772 92" dur="5.5s" repeatCount="indefinite"/>
-      <circle cx="772" cy="58" r="2.8" fill="#34d399" filter="url(#hero-glow)"/>
-    </g>
-    <circle cx="772" cy="92" r="24" fill="url(#hero-core-glow)">
-      <animate attributeName="r" values="20;27;20" dur="3s" repeatCount="indefinite"/>
+    <!-- Expanding sonar pulse rings -->
+    <circle cx="770" cy="92" r="18" fill="none" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="r" values="16;64" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0" dur="3.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="772" cy="92" r="14" fill="#0c1528" stroke="#38bdf8" stroke-width="1.4"/>
-    <text x="772" y="96" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">{}</text>
+    <circle cx="770" cy="92" r="18" fill="none" stroke="#34d399" stroke-width="1">
+      <animate attributeName="r" values="16;64" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Rotating hexagon -->
+    <polygon points="820.0,92.0 795.0,135.3 745.0,135.3 720.0,92.0 745.0,48.7 795.0,48.7" fill="none" stroke="#38bdf8" stroke-width="1.1" stroke-dasharray="6 4" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="0 770 92" to="360 770 92" dur="22s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Tilted 3D Orbital Ellipses + Motion Packets -->
+    <g transform="rotate(-28 770 92)">
+      <ellipse id="orb-a" cx="770" cy="92" rx="58" ry="22" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.45"/>
+      <circle r="3.5" fill="#38bdf8" filter="url(#hero-glow)">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M 712,92 a 58,22 0 1,0 116,0 a 58,22 0 1,0 -116,0"/>
+      </circle>
+      <circle r="2.6" fill="#fbbf24" filter="url(#hero-glow)">
+        <animateMotion dur="4.2s" begin="-2.1s" repeatCount="indefinite" path="M 712,92 a 58,22 0 1,0 116,0 a 58,22 0 1,0 -116,0"/>
+      </circle>
+    </g>
+
+    <g transform="rotate(28 770 92)">
+      <ellipse id="orb-b" cx="770" cy="92" rx="58" ry="22" fill="none" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.45"/>
+      <circle r="3.4" fill="#34d399" filter="url(#hero-glow)">
+        <animateMotion dur="5.0s" repeatCount="indefinite" path="M 828,92 a 58,22 0 1,1 -116,0 a 58,22 0 1,1 116,0"/>
+      </circle>
+      <circle r="2.6" fill="#a78bfa" filter="url(#hero-glow)">
+        <animateMotion dur="5.0s" begin="-2.5s" repeatCount="indefinite" path="M 828,92 a 58,22 0 1,1 -116,0 a 58,22 0 1,1 116,0"/>
+      </circle>
+    </g>
+
+    <!-- Pulsing Central Core -->
+    <circle cx="770" cy="92" r="24" fill="url(#hero-core-glow)">
+      <animate attributeName="r" values="20;28;20" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="770" cy="92" r="14.5" fill="#0b1426" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="770" y="96" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">{}</text>
   </g>
 
-  <line x1="28" y1="138" x2="852" y2="138" stroke="#1b263b" stroke-width="1"/>
+  <line x1="28" y1="140" x2="852" y2="140" stroke="#1b263b" stroke-width="1"/>
 
   <!-- 4 crisp pillar cards -->
-  <g transform="translate(28, 154)">
+  <g transform="translate(28, 156)">
     <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="1" y="0" width="194" height="2" rx="1" fill="#38bdf8" opacity="0.8"/>
     <text x="14" y="20" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SYSTEMS</text>
     <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
   </g>
 
-  <g transform="translate(237, 154)">
+  <g transform="translate(237, 156)">
     <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="1" y="0" width="194" height="2" rx="1" fill="#a78bfa" opacity="0.8"/>
     <text x="14" y="20" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">AI AGENTS &amp; PERFORMANCE</text>
     <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Redis · Playwright</text>
   </g>
 
-  <g transform="translate(446, 154)">
+  <g transform="translate(446, 156)">
     <rect x="0" y="0" width="212" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.8"/>
     <text x="14" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">COMPETITIVE PROGRAMMING</text>
     <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1666 · LC 2138 · 1500+ AC</text>
   </g>
 
-  <g transform="translate(671, 154)">
+  <g transform="translate(671, 156)">
     <rect x="0" y="0" width="181" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <rect x="1" y="0" width="179" height="2" rx="1" fill="#34d399" opacity="0.8"/>
     <text x="14" y="20" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">QUANTITATIVE ANALYSIS</text>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="100%" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 286" width="100%" role="img">
   <defs>
     <pattern id="ted-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
@@ -30,31 +30,31 @@
       </feMerge>
     </filter>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="289" rx="16" fill="url(#ted-bg)" stroke="#1b263b" stroke-width="1"/>
-  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-dots)"/>
-  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-g1)"/>
-  <rect x="1" y="1" width="878" height="288" rx="15" fill="url(#ted-g2)"/>
+  <rect x="0.5" y="0.5" width="879" height="285" rx="16" fill="url(#ted-bg)" stroke="#1b263b" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="284" rx="15" fill="url(#ted-dots)"/>
+  <rect x="1" y="1" width="878" height="284" rx="15" fill="url(#ted-g1)"/>
+  <rect x="1" y="1" width="878" height="284" rx="15" fill="url(#ted-g2)"/>
   <rect x="48" y="0.5" width="784" height="1.8" fill="url(#ted-rail)"/>
   
-  <text x="26" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">// project 03 · TED — Real-Time AI Meeting Copilot &amp; Context Engine</text>
+  <text x="26" y="28" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">DATA &amp; EXECUTION FLOW</text>
   
-  <circle cx="588.0" cy="25" r="3.5" fill="#a78bfa">
+  <circle cx="588.0" cy="24" r="3.5" fill="#a78bfa">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="854" y="29" text-anchor="end" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">WebSockets · Deepgram · Redis · Electron</text>
+  <text x="854" y="28" text-anchor="end" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">WebSockets · Deepgram · Redis · Electron</text>
 
   
-  <rect x="24" y="46" width="210" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
-  <text x="36" y="62" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">DESKTOP OVERLAY</text>
+  <rect x="24" y="44" width="210" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="36" y="60" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">DESKTOP OVERLAY</text>
   
-  <rect x="250" y="46" width="336" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
-  <text x="262" y="62" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">LOW-LATENCY STREAMING CORE</text>
+  <rect x="250" y="44" width="336" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="262" y="60" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">LOW-LATENCY STREAMING CORE</text>
   
-  <rect x="602" y="46" width="254" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#34d399" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
-  <text x="614" y="62" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">MULTI-CHANNEL AUDIO &amp; AI</text>
+  <rect x="602" y="44" width="254" height="196" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#34d399" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <text x="614" y="60" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" opacity="0.9">MULTI-CHANNEL AUDIO &amp; AI</text>
 
   
-  <path id="td-up1" d="M 218,86 L 266,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-up1" d="M 218,84 L 266,84" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0s"/>
     <animateMotion dur="1.3s" begin="0s" repeatCount="indefinite" >
@@ -62,7 +62,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-up2" d="M 426,86 L 442,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-up2" d="M 426,84 L 442,84" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.2s"/>
     <animateMotion dur="0.9s" begin="0.2s" repeatCount="indefinite" >
@@ -70,7 +70,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-up3" d="M 570,86 L 618,86" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-up3" d="M 570,84 L 618,84" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.4s"/>
     <animateMotion dur="1.2s" begin="0.4s" repeatCount="indefinite" >
@@ -78,7 +78,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-up4" d="M 728,124 L 728,154" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-up4" d="M 728,122 L 728,152" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.6s"/>
     <animateMotion dur="1.3s" begin="0.6s" repeatCount="indefinite" >
@@ -86,7 +86,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-dn3" d="M 570,106 L 618,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-dn3" d="M 570,104 L 618,104" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.1s"/>
     <animateMotion dur="1.2s" begin="0.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
@@ -94,7 +94,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-dn2" d="M 426,106 L 442,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-dn2" d="M 426,104 L 442,104" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.3s"/>
     <animateMotion dur="0.9s" begin="0.3s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
@@ -102,7 +102,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-dn1" d="M 218,106 L 266,106" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-dn1" d="M 218,104 L 266,104" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#34d399" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.5s"/>
     <animateMotion dur="1.3s" begin="0.5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
@@ -110,7 +110,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-db" d="M 346,124 L 346,154" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-db" d="M 346,122 L 346,152" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#a78bfa" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.4s"/>
     <animateMotion dur="1.5s" begin="0.4s" repeatCount="indefinite" >
@@ -118,7 +118,7 @@
     </animateMotion>
   </circle>
   
-  <path id="td-ocr" d="M 129,154 L 129,124" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <path id="td-ocr" d="M 129,152 L 129,122" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <circle r="2.8" fill="#38bdf8" opacity="0" filter="url(#ted-glow)">
     <set attributeName="opacity" to="1" begin="0.3s"/>
     <animateMotion dur="1.5s" begin="0.3s" repeatCount="indefinite" >
@@ -128,57 +128,57 @@
 
   
   <g>
-    <rect x="40" y="70" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="41" y="70" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
-    <text x="129.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Electron + Next.js</text>
-    <text x="129.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">click-through overlay</text>
+    <rect x="40" y="68" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="68" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="129.0" y="91" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Electron + Next.js</text>
+    <text x="129.0" y="108" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">click-through overlay</text>
   </g>
   
   <g>
-    <rect x="40" y="154" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="41" y="154" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
-    <text x="129.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Web Audio + OCR</text>
-    <text x="129.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">mic/sys + screen context</text>
+    <rect x="40" y="152" width="178" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="41" y="152" width="176" height="2.6" rx="1.3" fill="#38bdf8" opacity="0.9"/>
+    <text x="129.0" y="175" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Web Audio + OCR</text>
+    <text x="129.0" y="192" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">mic/sys + screen context</text>
   </g>
 
   
   <g>
-    <rect x="266" y="70" width="160" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="267" y="70" width="158" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
-    <text x="346.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Realtime Gateway</text>
-    <text x="346.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">WebSocket event stream</text>
+    <rect x="266" y="68" width="160" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="267" y="68" width="158" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="346.0" y="91" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Realtime Gateway</text>
+    <text x="346.0" y="108" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">WebSocket event stream</text>
   </g>
   
   <g>
-    <rect x="442" y="70" width="128" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="443" y="70" width="126" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
-    <text x="506.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Redis Bus</text>
-    <text x="506.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">low-latency cache</text>
+    <rect x="442" y="68" width="128" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="443" y="68" width="126" height="2.6" rx="1.3" fill="#fbbf24" opacity="0.9"/>
+    <text x="506.0" y="91" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Redis Bus</text>
+    <text x="506.0" y="108" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">low-latency cache</text>
   </g>
   
   <g>
-    <rect x="266" y="154" width="304" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="267" y="154" width="302" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
-    <text x="418.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PostgreSQL (Prisma)</text>
-    <text x="418.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">transcripts · analytics · usage quotas</text>
+    <rect x="266" y="152" width="304" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="267" y="152" width="302" height="2.6" rx="1.3" fill="#a78bfa" opacity="0.9"/>
+    <text x="418.0" y="175" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PostgreSQL (Prisma)</text>
+    <text x="418.0" y="192" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">transcripts · analytics · usage quotas</text>
   </g>
 
   
   <g>
-    <rect x="618" y="70" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="619" y="70" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
-    <text x="728.0" y="93" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Deepgram STT</text>
-    <text x="728.0" y="110" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">independent audio channels</text>
+    <rect x="618" y="68" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="619" y="68" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="728.0" y="91" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Deepgram STT</text>
+    <text x="728.0" y="108" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">independent audio channels</text>
   </g>
   
   <g>
-    <rect x="618" y="154" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <rect x="619" y="154" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
-    <text x="728.0" y="177" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Token-Level AI</text>
-    <text x="728.0" y="194" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">incremental context delivery</text>
+    <rect x="618" y="152" width="220" height="54" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
+    <rect x="619" y="152" width="218" height="2.6" rx="1.3" fill="#34d399" opacity="0.9"/>
+    <text x="728.0" y="175" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Token-Level AI</text>
+    <text x="728.0" y="192" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">incremental context delivery</text>
   </g>
 
-  <text x="26" y="268" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
+  <text x="26" y="265" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
     low-latency multi-channel audio · streaming transcription &amp; token delivery · OCR screen capture context
   </text>
 

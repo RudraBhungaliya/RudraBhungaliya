@@ -46,13 +46,13 @@
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Live status badge -->
-  <g transform="translate(650, 16)">
-    <rect x="0" y="0" width="202" height="22" rx="11" fill="#0d1728" stroke="#2d3d5c" stroke-width="1"/>
+  <!-- Live status badge: SYSTEMS · PERFORMANCE · ALGORITHMS -->
+  <g transform="translate(612, 16)">
+    <rect x="0" y="0" width="240" height="22" rx="11" fill="#0d1728" stroke="#2d3d5c" stroke-width="1"/>
     <circle cx="14" cy="11" r="3.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="25" y="14.5" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">SYSTEMS · QUANT · ALGORITHMS</text>
+    <text x="25" y="14.5" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">SYSTEMS · PERFORMANCE · ALGORITHMS</text>
   </g>
 
   <!-- Title & Bio -->
@@ -60,22 +60,22 @@
   <text x="310" y="80" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">build it out</text>
 
   <text x="28" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">
-    Engineering distributed systems, low-latency AI agents, quantitative models, and high-performance backends.
+    Engineering distributed systems, high-throughput TypeScript backends, AI agents, and quantitative models.
   </text>
 
   <line x1="28" y1="128" x2="852" y2="128" stroke="#1b263b" stroke-width="1"/>
 
-  <!-- 4 crisp pillar cards -->
+  <!-- 4 crisp pillar cards promoting TypeScript, LangGraph, Distributed Systems, CP & Quant -->
   <g transform="translate(28, 144)">
     <rect x="0" y="0" width="196" height="46" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <text x="14" y="19" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">DISTRIBUTED SYSTEMS</text>
-    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Kafka · Redis · Queues · Go</text>
+    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">TypeScript · Kafka · Go · Queues</text>
   </g>
 
   <g transform="translate(237, 144)">
     <rect x="0" y="0" width="196" height="46" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
     <text x="14" y="19" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">AI AGENTS &amp; PERFORMANCE</text>
-    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Fastify · Streams</text>
+    <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Redis · Playwright</text>
   </g>
 
   <g transform="translate(446, 144)">

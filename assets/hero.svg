@@ -60,15 +60,15 @@
   <text x="310" y="80" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">build it out</text>
 
   <text x="28" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">
-    Engineering distributed systems, high-throughput TypeScript backends, AI agents, and quantitative models.
+    Building backend systems, real-time pipelines, AI agents, and quantitative models.
   </text>
 
   <line x1="28" y1="128" x2="852" y2="128" stroke="#1b263b" stroke-width="1"/>
 
-  <!-- 4 crisp pillar cards promoting System Design concepts, AI Agents, CP & Quant -->
+  <!-- 4 crisp pillar cards -->
   <g transform="translate(28, 144)">
     <rect x="0" y="0" width="196" height="46" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-    <text x="14" y="19" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">DISTRIBUTED SYSTEMS</text>
+    <text x="14" y="19" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SYSTEMS</text>
     <text x="14" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
   </g>
 

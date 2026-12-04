@@ -20,10 +20,10 @@
   <!-- Crisp high-contrast title -->
   <text x="68" y="32.5" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.6">TECHNICAL SKILLS</text>
   <!-- Right subtitle + pulsing dot -->
-  <circle cx="619.2" cy="27" r="3.2" fill="#34d399">
+  <circle cx="638.1" cy="27" r="3.2" fill="#34d399">
     <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
   </circle>
-  <text x="858" y="31" text-anchor="end" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" opacity="0.88">TypeScript · C++ · LangGraph · Kafka</text>
+  <text x="858" y="31" text-anchor="end" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" opacity="0.88">C++ · Systems · LangGraph · Kafka</text>
   <!-- Bottom accent sweep -->
   <rect x="16" y="52" width="848" height="1.5" fill="url(#h-stack-line)"/>
 </svg>

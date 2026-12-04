@@ -18,13 +18,13 @@
 
 <img src="./assets/headers/projects.svg" alt="01 Projects & System Workflows" width="100%" />
 
-<a href="https://github.com/RudraBhungaliya/DeployDock"><img src="./assets/headers/deploydock-title.svg" alt="DeployDock — Distributed Deployment Platform" width="100%" /></a>
+<a href="https://github.com/RudraBhungaliya/DeployDock"><img src="./assets/headers/deploydock-title.svg" alt="DeployDock — Automated Deployment Platform" width="100%" /></a>
 
 `TypeScript` · `Go` · `Apache Kafka` · `MongoDB` · `Redis` · `Socket.IO` · `Docker` · `Caddy`
 
 <img src="./assets/workflows/deploydock.svg" alt="DeployDock workflow: GitHub webhook -> API + Outbox -> Apache Kafka -> idempotent worker -> Go build runner -> Redis Pub/Sub Socket.IO logs & versioned release proxy" width="100%" />
 
-- Distributed deployment platform for static sites, Next.js applications, and Node.js backends directly from GitHub with automated builds, live streaming logs, and custom HTTPS subdomains.
+- Automated deployment platform for static sites, Next.js applications, and Node.js backends directly from GitHub with isolated builds, live streaming logs, and custom HTTPS subdomains.
 - Uses a durable **MongoDB** outbox into **Apache Kafka** with idempotent build workers, **Redis Pub/Sub → Socket.IO** log streaming, and atomic release promotion that keeps the previous healthy deployment live if a build fails.
 
 <br/>
@@ -45,10 +45,10 @@
 
 `Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `Redis` · `Deepgram` · `Electron` · `CI/CD`
 
-<img src="./assets/workflows/ted.svg" alt="TED workflow: Electron overlay + Web Audio + OCR -> TypeScript streaming core & Redis -> Deepgram multi-channel STT & token-level AI delivery" width="100%" />
+<img src="./assets/workflows/ted.svg" alt="TED workflow: Electron overlay + Web Audio + OCR -> streaming core & Redis -> Deepgram multi-channel STT & token-level AI delivery" width="100%" />
 
 - Built a real-time AI meeting copilot that captures microphone and system audio, streams speech to **Deepgram** for transcription, and generates context-aware responses via a low-latency multi-channel audio pipeline and **Web Audio APIs**.
-- Architectured a **TypeScript** streaming backend backed by **PostgreSQL**, **Prisma**, and **Redis** for session lifecycle management, transcript persistence, analytics, AI conversation history, and subscription-based usage quotas.
+- Architected a low-latency streaming backend backed by **PostgreSQL**, **Prisma**, and **Redis** for session lifecycle management, transcript persistence, analytics, AI conversation history, and subscription-based usage quotas.
 - Developed an **Electron** desktop overlay with click-through interaction, OCR-based screen context extraction, and screen capture analysis for incremental token-level assistance.
 
 ---

@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/RudraBhungaliya/RudraBhungaliya/output/snake-dark.svg" alt="GitHub contribution snake" width="100%" />
+
+<br/>
+
 <img src="./assets/hero.svg" alt="Rudra Bhungaliya — Systems, Performance & Algorithms" width="100%" />
 
 <br/>
@@ -8,7 +12,7 @@
 
 <br/>
 
-<a href="#projects"><b>Projects</b></a> · <a href="#competitive-programming"><b>Competitive Programming</b></a> · <a href="#quant"><b>Quantitative Analysis</b></a> · <a href="#stack"><b>Technical Skills</b></a> · <a href="#activity"><b>Activity</b></a>
+<a href="#projects"><b>Projects</b></a> · <a href="#competitive-programming"><b>Competitive Programming</b></a> · <a href="#quant"><b>Quantitative Analysis</b></a> · <a href="#stack"><b>Technical Skills</b></a>
 
 </div>
 
@@ -74,13 +78,3 @@
 <img src="./assets/headers/stack.svg" alt="04 Technical Skills" width="100%" />
 
 <img src="./assets/stack.svg" alt="Technical skills: TypeScript, C++, JavaScript, C, Go, Python, Node.js, Express.js, Next.js, React.js, Fastify, Electron, PostgreSQL, MongoDB, MySQL, Redis, LangGraph, Apache Kafka, Playwright, WebSockets, Prisma, Docker, CI/CD, DSA, System Design, OS, DBMS, Computer Networks, OOP" width="100%" />
-
----
-
-<a id="activity"></a>
-
-<img src="./assets/headers/activity.svg" alt="05 Contribution Pulse" width="100%" />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/RudraBhungaliya/RudraBhungaliya/output/snake-dark.svg" alt="GitHub contribution snake" width="100%" />
-</div>

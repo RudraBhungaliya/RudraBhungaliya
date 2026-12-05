@@ -3,6 +3,9 @@
     <pattern id="hero-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
     </pattern>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="878" height="226" rx="15"/>
+    </clipPath>
     <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070b14"/>
       <stop offset="100%" stop-color="#050810"/>
@@ -12,6 +15,11 @@
       <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
       <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.9"/>
       <stop offset="80%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero-sweep-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="hero-g1" cx="15%" cy="10%" r="55%">
@@ -35,6 +43,11 @@
   <rect x="1" y="1" width="878" height="226" rx="15" fill="url(#hero-g1)"/>
   <rect x="1" y="1" width="878" height="226" rx="15" fill="url(#hero-g2)"/>
   <rect x="48" y="0.5" width="784" height="1.8" fill="url(#hero-rail)"/>
+  <g clip-path="url(#hero-clip)">
+    <rect x="-180" y="0.5" width="180" height="2" fill="url(#hero-sweep-edge)" filter="url(#hero-glow)">
+      <animate attributeName="x" values="-180;880" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
   
   <defs>
     <clipPath id="hero-clip">
@@ -71,8 +84,15 @@
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .pillar { transition: transform 0.3s ease, filter 0.3s ease; }
-      .pillar:hover { filter: brightness(1.22); }
+      .pillar {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 0.35s ease, filter 0.35s ease;
+      }
+      .pillar:hover {
+        transform: perspective(500px) rotateX(8deg) rotateY(-6deg) translateY(-4px) scale(1.02);
+        filter: brightness(1.25);
+      }
     </style>
   </defs>
 
@@ -150,59 +170,98 @@
     Building backend systems, real-time pipelines, AI agents, and quantitative models.
   </text>
 
-  <!-- Right-side Animated Solar Sun Figure -->
+  <!-- Right-side Charging Solar Sun Figure (absorbing inward energy streams + charging ring) -->
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="5.2s" repeatCount="indefinite"/>
 
-    <!-- Expanding solar corona ripples -->
-    <circle cx="770" cy="92" r="22" fill="none" stroke="#fbbf24" stroke-width="1.1">
-      <animate attributeName="r" values="22;56" dur="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;0" dur="3.4s" repeatCount="indefinite"/>
+    <!-- Inward-converging energy absorption rings (charging inward into core) -->
+    <circle cx="770" cy="92" r="58" fill="none" stroke="#fbbf24" stroke-width="1.1">
+      <animate attributeName="r" values="58;18" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.1" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="770" cy="92" r="22" fill="none" stroke="#fde047" stroke-width="0.9">
-      <animate attributeName="r" values="22;56" dur="3.4s" begin="-1.7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.5;0" dur="3.4s" begin="-1.7s" repeatCount="indefinite"/>
+    <circle cx="770" cy="92" r="58" fill="none" stroke="#38bdf8" stroke-width="1.0">
+      <animate attributeName="r" values="58;18" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.65;0.1" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Soft breathing solar glow -->
+    <!-- 6 inward energy particles converging into the sun along radial lines -->
+    <line x1="828.0" y1="107.5" x2="770" y2="92" stroke="#fde047" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#fef08a" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="828.0;770" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="107.5;92" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>
+        </circle><line x1="785.5" y1="150.0" x2="770" y2="92" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#38bdf8" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="785.5;770" dur="1.9s" begin="-0.32s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="150.0;92" dur="1.9s" begin="-0.32s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="-0.32s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="-0.32s" repeatCount="indefinite"/>
+        </circle><line x1="727.6" y1="134.4" x2="770" y2="92" stroke="#fde047" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#fef08a" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="727.6;770" dur="1.9s" begin="-0.64s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="134.4;92" dur="1.9s" begin="-0.64s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="-0.64s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="-0.64s" repeatCount="indefinite"/>
+        </circle><line x1="712.0" y1="76.5" x2="770" y2="92" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#38bdf8" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="712.0;770" dur="1.9s" begin="-0.96s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="76.5;92" dur="1.9s" begin="-0.96s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="-0.96s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="-0.96s" repeatCount="indefinite"/>
+        </circle><line x1="754.5" y1="34.0" x2="770" y2="92" stroke="#fde047" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#fef08a" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="754.5;770" dur="1.9s" begin="-1.28s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="34.0;92" dur="1.9s" begin="-1.28s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="-1.28s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="-1.28s" repeatCount="indefinite"/>
+        </circle><line x1="812.4" y1="49.6" x2="770" y2="92" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.35"/>
+        <circle r="2.5" fill="#38bdf8" filter="url(#hero-glow)">
+          <animate attributeName="cx" values="812.4;770" dur="1.9s" begin="-1.60s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="49.6;92" dur="1.9s" begin="-1.60s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="1.2;3.2;0.8" dur="1.9s" begin="-1.60s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;1;0" dur="1.9s" begin="-1.60s" repeatCount="indefinite"/>
+        </circle>
+
+    <!-- Soft breathing solar glow swelling as it charges -->
     <circle cx="770" cy="92" r="48" fill="url(#sun-corona)">
-      <animate attributeName="r" values="42;54;42" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="36;56;36" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Rotating outer 16-ray corona -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0 770 92" to="360 770 92" dur="24s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 770 92" to="360 770 92" dur="22s" repeatCount="indefinite"/>
       <line x1="800.0" y1="92.0" x2="820.0" y2="92.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="797.7" y1="103.5" x2="807.9" y2="107.7" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="791.2" y1="113.2" x2="805.4" y2="127.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="781.5" y1="119.7" x2="785.7" y2="129.9" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="770.0" y1="122.0" x2="770.0" y2="142.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="758.5" y1="119.7" x2="754.3" y2="129.9" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="748.8" y1="113.2" x2="734.6" y2="127.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="742.3" y1="103.5" x2="732.1" y2="107.7" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="740.0" y1="92.0" x2="720.0" y2="92.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="742.3" y1="80.5" x2="732.1" y2="76.3" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="748.8" y1="70.8" x2="734.6" y2="56.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="758.5" y1="64.3" x2="754.3" y2="54.1" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="770.0" y1="62.0" x2="770.0" y2="42.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="781.5" y1="64.3" x2="785.7" y2="54.1" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/><line x1="791.2" y1="70.8" x2="805.4" y2="56.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/><line x1="797.7" y1="80.5" x2="807.9" y2="76.3" stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
     </g>
 
     <!-- Counter-rotating inner flare rays -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="360 770 92" to="0 770 92" dur="14s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 770 92" to="0 770 92" dur="12s" repeatCount="indefinite"/>
       <line x1="792.2" y1="101.2" x2="801.4" y2="105.0" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="779.2" y1="114.2" x2="783.0" y2="123.4" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="760.8" y1="114.2" x2="757.0" y2="123.4" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="747.8" y1="101.2" x2="738.6" y2="105.0" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="747.8" y1="82.8" x2="738.6" y2="79.0" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="760.8" y1="69.8" x2="757.0" y2="60.6" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="779.2" y1="69.8" x2="783.0" y2="60.6" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/><line x1="792.2" y1="82.8" x2="801.4" y2="79.0" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
     </g>
 
-    <!-- Subtle dotted solar halo with orbiting flares -->
-    <circle cx="770" cy="92" r="54" fill="none" stroke="#fbbf24" stroke-width="0.8" stroke-dasharray="2 5" opacity="0.45"/>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0 770 92" to="360 770 92" dur="10s" repeatCount="indefinite"/>
-      <circle cx="824" cy="92" r="2.6" fill="#fef08a" filter="url(#hero-glow)"/>
-      <circle cx="716" cy="92" r="2.2" fill="#38bdf8" filter="url(#hero-glow)"/>
-    </g>
+    <!-- Circular Energy Charge Ring filling 0% -> 100% around the core -->
+    <circle cx="770" cy="92" r="24" fill="none" stroke="#1e293b" stroke-width="2.5" opacity="0.7"/>
+    <circle cx="770" cy="92" r="24" fill="none" stroke="#fef08a" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="151" transform="rotate(-90 770 92)" filter="url(#hero-glow)">
+      <animate attributeName="stroke-dashoffset" values="151;0;151" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
 
-    <!-- Glowing Sun Core -->
-    <circle cx="770" cy="92" r="20" fill="url(#sun-disc)" filter="url(#hero-glow)"/>
-    <circle cx="770" cy="92" r="20" fill="none" stroke="#fef08a" stroke-width="1" opacity="0.8"/>
-    <circle cx="770" cy="92" r="14" fill="none" stroke="#ffffff" stroke-width="0.7" opacity="0.35"/>
+    <!-- Glowing Sun Core pulsing on full charge -->
+    <circle cx="770" cy="92" r="18.5" fill="url(#sun-disc)" filter="url(#hero-glow)">
+      <animate attributeName="r" values="17.5;21;17.5" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="770" cy="92" r="19" fill="none" stroke="#fef08a" stroke-width="1" opacity="0.85"/>
   </g>
 
   <line x1="28" y1="140" x2="852" y2="140" stroke="#1b263b" stroke-width="1"/>
 
-  <!-- 4 crisp hovering/floating pillar cards -->
+  <!-- 4 tilting & hovering pillar cards -->
   <g transform="translate(28, 156)">
     <g class="pillar">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="-1.1 98 24; 1.1 98 24; -1.1 98 24" dur="5.0s" begin="0s" repeatCount="indefinite"/>
       <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-      <rect x="1" y="0" width="194" height="2" rx="1" fill="#38bdf8" opacity="0.85"/>
+      <rect x="1" y="0" width="194" height="2" rx="1" fill="#38bdf8" opacity="0.9"/>
       <text x="14" y="20" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">SYSTEMS</text>
       <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Outbox · Kafka · Pub/Sub · Proxy</text>
     </g>
@@ -210,9 +269,9 @@
 
   <g transform="translate(237, 156)">
     <g class="pillar">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-1.05s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="1.1 98 24; -1.1 98 24; 1.1 98 24" dur="5.0s" begin="-1.25s" repeatCount="indefinite"/>
       <rect x="0" y="0" width="196" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-      <rect x="1" y="0" width="194" height="2" rx="1" fill="#a78bfa" opacity="0.85"/>
+      <rect x="1" y="0" width="194" height="2" rx="1" fill="#a78bfa" opacity="0.9"/>
       <text x="14" y="20" fill="#a78bfa" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">AI AGENTS &amp; PERFORMANCE</text>
       <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">LangGraph · Redis · Playwright</text>
     </g>
@@ -220,9 +279,9 @@
 
   <g transform="translate(446, 156)">
     <g class="pillar">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-2.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="-1.1 106 24; 1.1 106 24; -1.1 106 24" dur="5.0s" begin="-2.5s" repeatCount="indefinite"/>
       <rect x="0" y="0" width="212" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-      <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.85"/>
+      <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.9"/>
       <text x="14" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">COMPETITIVE PROGRAMMING</text>
       <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1666 · LC 2138 · 1500+ AC</text>
     </g>
@@ -230,9 +289,9 @@
 
   <g transform="translate(671, 156)">
     <g class="pillar">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" begin="-3.15s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="1.1 90 24; -1.1 90 24; 1.1 90 24" dur="5.0s" begin="-3.75s" repeatCount="indefinite"/>
       <rect x="0" y="0" width="181" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
-      <rect x="1" y="0" width="179" height="2" rx="1" fill="#34d399" opacity="0.85"/>
+      <rect x="1" y="0" width="179" height="2" rx="1" fill="#34d399" opacity="0.9"/>
       <text x="14" y="20" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">QUANTITATIVE ANALYSIS</text>
       <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">WorldQuant Gold · #1500</text>
     </g>

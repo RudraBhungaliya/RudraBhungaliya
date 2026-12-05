@@ -3,6 +3,9 @@
     <pattern id="dd-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
     </pattern>
+    <clipPath id="dd-clip">
+      <rect x="1" y="1" width="878" height="320" rx="15"/>
+    </clipPath>
     <linearGradient id="dd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070b14"/>
       <stop offset="100%" stop-color="#050810"/>
@@ -12,6 +15,11 @@
       <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
       <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.9"/>
       <stop offset="80%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dd-sweep-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="dd-g1" cx="15%" cy="10%" r="55%">
@@ -35,6 +43,11 @@
   <rect x="1" y="1" width="878" height="320" rx="15" fill="url(#dd-g1)"/>
   <rect x="1" y="1" width="878" height="320" rx="15" fill="url(#dd-g2)"/>
   <rect x="48" y="0.5" width="784" height="1.8" fill="url(#dd-rail)"/>
+  <g clip-path="url(#dd-clip)">
+    <rect x="-180" y="0.5" width="180" height="2" fill="url(#dd-sweep-edge)" filter="url(#dd-glow)">
+      <animate attributeName="x" values="-180;880" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
   
   <text x="26" y="28" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">DATA &amp; EXECUTION FLOW</text>
   

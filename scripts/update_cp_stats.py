@@ -184,6 +184,14 @@ def render_cp_svg(cf: dict, lc: dict) -> str:
     <pattern id="cp-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.7"/>
     </pattern>
+    <clipPath id="cp-clip">
+      <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="15"/>
+    </clipPath>
+    <linearGradient id="cp-sweep-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{CYAN}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{CYAN}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="{EMERALD}" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="cp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{BG_TOP}"/>
       <stop offset="100%" stop-color="{BG_BOT}"/>
@@ -225,6 +233,11 @@ def render_cp_svg(cf: dict, lc: dict) -> str:
   <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="15" fill="url(#cp-g1)"/>
   <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="15" fill="url(#cp-g2)"/>
   <rect x="48" y="0.5" width="{w-96}" height="1.8" fill="url(#cp-rail)"/>
+  <g clip-path="url(#cp-clip)">
+    <rect x="-180" y="0.5" width="180" height="2" fill="url(#cp-sweep-edge)" filter="url(#cp-glow)">
+      <animate attributeName="x" values="-180;{w}" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
   <rect x="24" y="22" width="398" height="196" rx="11" fill="{CARD}" stroke="{BORDER_HI}" stroke-width="1"/>
   <text x="42" y="46" fill="{TEXT}" font-family="{FONT_MONO}" font-size="13" font-weight="700">Codeforces</text>

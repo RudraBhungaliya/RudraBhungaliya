@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RudraBhungaliya/RudraBhungaliya/output/snake-dark.svg" alt="GitHub contribution snake" width="100%" />
-
-<br/>
-
 <img src="./assets/hero.svg" alt="Rudra Bhungaliya — Systems, Performance & Algorithms" width="100%" />
 
 <br/>
@@ -24,36 +20,36 @@
 
 <a href="https://github.com/RudraBhungaliya/DeployDock"><img src="./assets/headers/deploydock-title.svg" alt="DeployDock — Automated Deployment Platform" width="100%" /></a>
 
-`TypeScript` · `Go` · `Apache Kafka` · `MongoDB` · `Redis` · `Socket.IO` · `Docker` · `Caddy`
+`Go` · `TypeScript` · `Next.js` · `Express.js` · `Apache Kafka` · `AWS ECS Fargate` · `AWS Lambda` · `AWS S3` · `ECR` · `CloudWatch` · `MongoDB` · `Redis` · `Socket.IO` · `Docker` · `Caddy` · `Cloudflare`
 
-<img src="./assets/workflows/deploydock.svg" alt="DeployDock workflow: GitHub webhook -> API + Outbox -> Apache Kafka -> idempotent worker -> Go build runner -> Redis Pub/Sub Socket.IO logs & versioned release proxy" width="100%" />
+<img src="./assets/workflows/deploydock.svg" alt="DeployDock workflow: GitHub webhook -> API + Outbox -> Apache Kafka -> ECS Worker -> ECS Fargate Go builder -> S3/Lambda Web Functions with Redis Socket.IO logs and Cloudflare/Caddy TLS" width="100%" />
 
-- Automated deployment platform for static sites, Next.js applications, and Node.js backends directly from GitHub with isolated builds, live streaming logs, and custom HTTPS subdomains.
-- Uses a durable **MongoDB** outbox into **Apache Kafka** with idempotent build workers, **Redis Pub/Sub → Socket.IO** log streaming, and atomic release promotion that keeps the previous healthy deployment live if a build fails.
+- Automated deployment platform for static sites, Next.js applications, and Node.js backends directly from GitHub with ephemeral **Go** builds on **AWS ECS Fargate**, live streaming logs, and wildcard HTTPS subdomains (`*.deploydock.dev`) via **Cloudflare + Caddy**.
+- Uses a durable **MongoDB** outbox into **Apache Kafka** with idempotent workers, **Private S3 + ARM64 Lambda Web Functions** served through a **SigV4** reverse proxy, **Redis Pub/Sub → Socket.IO** log streaming, **CloudWatch** runtime telemetry, and zero-downtime release promotion.
 
 <br/>
 
 <a href="https://github.com/RudraBhungaliya/JobPilot"><img src="./assets/headers/jobpilot-title.svg" alt="JobPilot — AI-Powered Job Discovery & Application Automation" width="100%" /></a>
 
-`Next.js` · `TypeScript` · `Node.js` · `Express.js` · `PostgreSQL` · `Prisma` · `LangGraph` · `Playwright` · `Redis` · `CI/CD`
+`Next.js` · `TypeScript` · `Node.js` · `Express.js` · `PostgreSQL` · `Prisma` · `LangGraph` · `Playwright` · `Redis` · `Gemini / OpenAI` · `SSE` · `GitHub Actions`
 
 <img src="./assets/workflows/jobpilot.svg" alt="JobPilot workflow: Next.js cockpit -> LangGraph discovery & ranking -> persistent task queues -> Playwright automation & HITL verification" width="100%" />
 
 - Built a job-discovery pipeline with profile-based ranking, deduplication, and normalized listings across recruitment sources.
-- Orchestrated **LangGraph** workflows for resume parsing, candidate-job matching, and tailored application generation.
+- Orchestrated **LangGraph** workflows with **Gemini / OpenAI** for resume parsing, candidate-job matching, and tailored application generation.
 - Engineered persistent task queues and scheduled workers with bounded concurrency, retries, and recoverable application states, automating forms via **Playwright** with human-in-the-loop verification and **SSE + PostgreSQL** status streaming.
 
 <br/>
 
 <a href="https://github.com/RudraBhungaliya/Ted"><img src="./assets/headers/ted-title.svg" alt="TED — Real-Time AI Meeting Copilot & Context Engine" width="100%" /></a>
 
-`Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `Redis` · `Deepgram` · `Electron` · `CI/CD`
+`Next.js` · `TypeScript` · `Fastify` · `Python` · `FastAPI` · `PostgreSQL` · `Prisma` · `Redis` · `Deepgram` · `Gemini / Grok` · `Electron` · `Tesseract OCR` · `Razorpay` · `CI/CD`
 
-<img src="./assets/workflows/ted.svg" alt="TED workflow: Electron overlay + Web Audio + OCR -> streaming core & Redis -> Deepgram multi-channel STT & token-level AI delivery" width="100%" />
+<img src="./assets/workflows/ted.svg" alt="TED workflow: Electron overlay + Web Audio + Tesseract OCR -> Fastify control plane & Redis -> FastAPI Deepgram multi-channel STT & Gemini/Grok streaming" width="100%" />
 
-- Built a real-time AI meeting copilot that captures microphone and system audio, streams speech to **Deepgram** for transcription, and generates context-aware responses via a low-latency multi-channel audio pipeline and **Web Audio APIs**.
-- Architected a low-latency streaming backend backed by **PostgreSQL**, **Prisma**, and **Redis** for session lifecycle management, transcript persistence, analytics, AI conversation history, and subscription-based usage quotas.
-- Developed an **Electron** desktop overlay with click-through interaction, OCR-based screen context extraction, and screen capture analysis for incremental token-level assistance.
+- Built a real-time AI meeting copilot that captures microphone and system audio, streams speech to **Deepgram** in a stateless **Python FastAPI** runtime, and generates context-aware responses via **Gemini / Grok** and **Web Audio APIs**.
+- Architectured a **Fastify** control plane backed by **PostgreSQL**, **Prisma**, and **Redis** for session lifecycle management, transcript persistence, analytics, AI conversation history, and **Razorpay** subscription usage quotas.
+- Developed an **Electron** desktop overlay with click-through interaction, **Tesseract OCR** screen context extraction, and screen capture analysis for incremental token-level assistance.
 
 ---
 
@@ -77,4 +73,4 @@
 
 <img src="./assets/headers/stack.svg" alt="04 Technical Skills" width="100%" />
 
-<img src="./assets/stack.svg" alt="Technical skills: TypeScript, C++, JavaScript, C, Go, Python, Node.js, Express.js, Next.js, React.js, Fastify, Electron, PostgreSQL, MongoDB, MySQL, Redis, LangGraph, Apache Kafka, Playwright, WebSockets, Prisma, Docker, CI/CD, DSA, System Design, OS, DBMS, Computer Networks, OOP" width="100%" />
+<img src="./assets/stack.svg" alt="Technical skills: C++, Go, TypeScript, JavaScript, Python, C, SQL, Bash, Node.js, Express.js, Fastify, FastAPI, Next.js, React, Electron, Tailwind, AWS ECS Fargate, AWS Lambda, S3, ECR, CloudWatch, Docker, Caddy, Cloudflare, PostgreSQL, MongoDB, Redis, MySQL, Apache Kafka, Prisma, LangGraph, Playwright, Socket.IO, WebSockets, SSE, Deepgram, Gemini/OpenAI, GitHub Actions, DSA, System Design, OS, DBMS, Networks, OOP" width="100%" />

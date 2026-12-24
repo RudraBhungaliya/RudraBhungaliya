@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 28" width="138" height="28" role="img" aria-label="GitHub Activity">
+  <rect x="0.5" y="0.5" width="137" height="27" rx="8" fill="#0c1220" stroke="#34d399" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="13" cy="14" r="3" fill="#34d399"/>
+  <text x="23" y="17.5" fill="#f1f5f9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">GitHub Activity</text>
+</svg>

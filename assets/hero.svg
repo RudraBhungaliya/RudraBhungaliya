@@ -283,7 +283,7 @@
       <rect x="0" y="0" width="212" height="48" rx="9" fill="#0c1220" stroke="#2d3d5c" stroke-width="1"/>
       <rect x="1" y="0" width="210" height="2" rx="1" fill="#fbbf24" opacity="0.9"/>
       <text x="14" y="20" fill="#fbbf24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">COMPETITIVE PROGRAMMING</text>
-      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1666 · LC 2138 · 1500+ AC</text>
+      <text x="14" y="37" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">CF 1700 · LC 2138 · 1500+ AC</text>
     </g>
   </g>
 

@@ -1,4 +1,4 @@
-name: Update Competitive Programming Stats
+name: Update Live Telemetry Stats
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  update-cp:
+  update-stats:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,15 +18,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch live Codeforces & LeetCode stats and regenerate SVG
+      - name: Fetch live Codeforces, LeetCode & GitHub stats and regenerate SVGs
         run: python3 scripts/update_cp_stats.py
 
-      - name: Commit updated cp-telemetry.svg if changed
+      - name: Commit updated telemetry SVGs if changed
         run: |
-          if ! git diff --quiet assets/cp-telemetry.svg; then
+          if ! git diff --quiet assets/cp-telemetry.svg assets/github-telemetry.svg; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/cp-telemetry.svg
+            git add assets/cp-telemetry.svg assets/github-telemetry.svg
             git commit -m "Checkpoint"
             git push
           fi

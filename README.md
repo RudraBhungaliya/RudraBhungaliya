@@ -8,23 +8,15 @@
 
 <br/>
 
-<a href="#github"><img src="./assets/nav/github.svg" alt="GitHub Activity" /></a>&nbsp;&nbsp;<a href="#projects"><img src="./assets/nav/projects.svg" alt="Projects" /></a>&nbsp;&nbsp;<a href="#competitive-programming"><img src="./assets/nav/cp.svg" alt="Competitive Programming" /></a>&nbsp;&nbsp;<a href="#quant"><img src="./assets/nav/quant.svg" alt="Quantitative" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav/skills.svg" alt="Skills" /></a>
+<a href="#projects"><img src="./assets/nav/projects.svg" alt="Projects" /></a>&nbsp;&nbsp;<a href="#competitive-programming"><img src="./assets/nav/cp.svg" alt="Competitive Programming" /></a>&nbsp;&nbsp;<a href="#quant"><img src="./assets/nav/quant.svg" alt="Quantitative" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav/skills.svg" alt="Skills" /></a>
 
 </div>
 
 ---
 
-<a id="github"></a>
-
-<img src="./assets/headers/github.svg" alt="01 GitHub Activity & Streak" width="100%" />
-
-<img src="./assets/github-telemetry.svg" alt="GitHub Activity: Total Contributions, Current Streak, Longest Streak, and Active Days" width="100%" />
-
----
-
 <a id="projects"></a>
 
-<img src="./assets/headers/projects.svg" alt="02 Projects & System Workflows" width="100%" />
+<img src="./assets/headers/projects.svg" alt="01 Projects & System Workflows" width="100%" />
 
 <a href="https://github.com/RudraBhungaliya/DeployDock"><img src="./assets/headers/deploydock-title.svg" alt="DeployDock — Automated Deployment Platform" width="100%" /></a>
 
@@ -63,7 +55,7 @@
 
 <a id="competitive-programming"></a>
 
-<img src="./assets/headers/cp.svg" alt="03 Competitive Programming" width="100%" />
+<img src="./assets/headers/cp.svg" alt="02 Competitive Programming" width="100%" />
 
 <img src="./assets/cp-telemetry.svg" alt="Competitive Programming: Codeforces Expert 1666, LeetCode Guardian 2138 (Top 1.3% Globally), CodeChef 4-Star 1910, 1500+ problems solved, ICPC & Meta Hacker Cup" width="100%" />
 
@@ -71,7 +63,7 @@
 
 <a id="quant"></a>
 
-<img src="./assets/headers/quant.svg" alt="04 Quantitative Analysis & Telemetry" width="100%" />
+<img src="./assets/headers/quant.svg" alt="03 Quantitative Analysis & Telemetry" width="100%" />
 
 <img src="./assets/impact-radar.svg" alt="WorldQuant Challenge Gold Level Global Rank 1500, ICPC & Meta Hacker Cup, and Systems Footprint across DeployDock, TED and JobPilot" width="100%" />
 
@@ -79,6 +71,6 @@
 
 <a id="stack"></a>
 
-<img src="./assets/headers/stack.svg" alt="05 Technical Skills" width="100%" />
+<img src="./assets/headers/stack.svg" alt="04 Technical Skills" width="100%" />
 
 <img src="./assets/stack.svg" alt="Technical skills: C++, Go, TypeScript, JavaScript, Python, C, SQL, Bash, Node.js, Express.js, Fastify, FastAPI, Next.js, React, Electron, Tailwind, AWS ECS Fargate, AWS Lambda, S3, ECR, CloudWatch, Docker, Caddy, Cloudflare, PostgreSQL, MongoDB, Redis, MySQL, Apache Kafka, Prisma, LangGraph, Playwright, Socket.IO, WebSockets, SSE, Deepgram, Gemini/OpenAI, GitHub Actions, DSA, System Design, OS, DBMS, Networks, OOP" width="100%" />

@@ -425,54 +425,18 @@ def render_cp_svg(cf: dict, lc: dict) -> str:
 
 
 def render_github_svg(gh: dict) -> str:
-    w, h = 880, 306
-    # 3 KPI Cards across top: x=24 (w=266), x=307 (w=266), x=590 (w=266)
-    # Bottom heatmap panel: x=24, y=154, w=832, h=130
-
-    # Build 53-week x 7-day grid from rolling_counts / rolling_levels
-    sorted_dates = sorted(gh["rolling_counts"].keys())
-    # Pad first week to Sunday (weekday(): Mon=0..Sun=6 -> Sun=0..Sat=6 via (wd+1)%7)
-    cells_svg = []
-    if sorted_dates:
-        first_dt = datetime.strptime(sorted_dates[0], "%Y-%m-%d")
-        offset = (first_dt.weekday() + 1) % 7
-        level_colors = {
-            0: "#111a2e",
-            1: "#0e3b5c",
-            2: "#0284c7",
-            3: "#38bdf8",
-            4: "#34d399",
-        }
-        gx0, gy0 = 42, 184
-        step = 15.0  # 53 * 15 = 795 -> fits cleanly inside 42..837!
-        size = 11.2
-        for idx, d in enumerate(sorted_dates):
-            pos = idx + offset
-            col = pos // 7
-            row = pos % 7
-            if col >= 53:
-                continue
-            lvl = gh["rolling_levels"].get(d, 0)
-            fill = level_colors.get(lvl, "#111a2e")
-            cx = round(gx0 + col * step, 1)
-            cy = round(gy0 + row * 12.6, 1)
-            op = "0.72" if lvl == 0 else "0.95"
-            cells_svg.append(
-                f'<rect x="{cx}" y="{cy}" width="{size}" height="{size - 1.2:.1f}" rx="2.3" fill="{fill}" opacity="{op}"/>'
-            )
-
+    w, h = 880, 162
     c_start, c_end = gh["current_range"]
     c_sub = f"{fmt_short(c_start)} – {fmt_short(c_end)}" if gh["current_streak"] > 0 else "ready to start"
     l_start, l_end = gh["longest_range"]
     l_sub = f"{fmt_short(l_start)} – {fmt_short(l_end)}" if gh["longest_streak"] > 0 else "-"
 
-    # Circular streak ring around current streak (cx=440, cy=79, r=32)
     scx, scy, srad = 440, 81, 30
     circ = round(2 * math.pi * srad, 1)
     streak_frac = min(1.0, max(0.12, gh["current_streak"] / max(1, gh["longest_streak"], 60)))
     dash_off = round(circ * (1 - streak_frac), 1)
-
-    years_str = " · ".join(f"{y}: {v:,}" for y, v in sorted(gh["yearly"].items()) if v > 0)
+    cur_year = datetime.now(timezone.utc).year
+    cur_year_tot = gh["yearly"].get(cur_year, 0)
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img">
   <defs>
@@ -481,9 +445,6 @@ def render_github_svg(gh: dict) -> str:
     </pattern>
     <clipPath id="gh-clip">
       <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="15"/>
-    </clipPath>
-    <clipPath id="hm-clip">
-      <rect x="42" y="182" width="796" height="92" rx="4"/>
     </clipPath>
     <linearGradient id="gh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{BG_TOP}"/>
@@ -503,11 +464,6 @@ def render_github_svg(gh: dict) -> str:
     <linearGradient id="streak-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{AMBER}"/>
       <stop offset="100%" stop-color="{ROSE}"/>
-    </linearGradient>
-    <linearGradient id="hm-scan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{CYAN}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="{CYAN}" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="{EMERALD}" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="gh-g1" cx="15%" cy="15%" r="55%">
       <stop offset="0%" stop-color="{EMERALD}" stop-opacity="0.11"/>
@@ -548,10 +504,10 @@ def render_github_svg(gh: dict) -> str:
     </circle>
     <text x="42" y="88" fill="{EMERALD}" font-family="{FONT_MONO}" font-size="32" font-weight="800">{gh["all_time"]:,}</text>
     <text x="42" y="109" fill="{TEXT}" font-family="{FONT_MONO}" font-size="10.5">{gh["rolling_total"]:,} in last 12 months</text>
-    <text x="42" y="126" fill="{DIM}" font-family="{FONT_MONO}" font-size="9.5">{gh["active_days"]} active days · all-time</text>
+    <text x="42" y="126" fill="{DIM}" font-family="{FONT_MONO}" font-size="9.5">{cur_year}: {cur_year_tot:,} · all-time</text>
   </g>
 
-  <!-- CARD 2: CURRENT STREAK (FLAME RING) -->
+  <!-- CARD 2: CURRENT STREAK -->
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" dur="4.6s" begin="-1.5s" repeatCount="indefinite"/>
     <rect x="307" y="22" width="266" height="118" rx="11" fill="{CARD}" stroke="{AMBER}" stroke-width="1" stroke-opacity="0.55"/>
@@ -559,7 +515,6 @@ def render_github_svg(gh: dict) -> str:
     <text x="325" y="46" fill="{AMBER}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700">CURRENT STREAK</text>
     <text x="555" y="46" text-anchor="end" fill="{MUTED}" font-family="{FONT_MONO}" font-size="9.5">{esc(c_sub)}</text>
 
-    <!-- Animated ring -->
     <circle cx="{scx}" cy="{scy + 4}" r="{srad}" fill="none" stroke="#182238" stroke-width="6"/>
     <circle cx="{scx}" cy="{scy + 4}" r="{srad}" fill="none" stroke="url(#streak-grad)" stroke-width="6" stroke-linecap="round" stroke-dasharray="{circ}" stroke-dashoffset="{dash_off}" transform="rotate(-90 {scx} {scy + 4})" filter="url(#gh-glow)">
       <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite"/>
@@ -571,7 +526,7 @@ def render_github_svg(gh: dict) -> str:
     <text x="555" y="126" text-anchor="end" fill="{AMBER}" font-family="{FONT_MONO}" font-size="9.5" font-weight="600">ACTIVE</text>
   </g>
 
-  <!-- CARD 3: LONGEST STREAK & PEAK DAY -->
+  <!-- CARD 3: LONGEST STREAK & ACTIVE DAYS -->
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" dur="4.6s" begin="-3.0s" repeatCount="indefinite"/>
     <rect x="590" y="22" width="266" height="118" rx="11" fill="{CARD}" stroke="{BORDER_HI}" stroke-width="1"/>
@@ -579,20 +534,8 @@ def render_github_svg(gh: dict) -> str:
     <text x="608" y="46" fill="{MUTED}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700">LONGEST STREAK</text>
     <text x="838" y="46" text-anchor="end" fill="{CYAN}" font-family="{FONT_MONO}" font-size="9.5">{esc(l_sub)}</text>
     <text x="608" y="88" fill="{CYAN}" font-family="{FONT_MONO}" font-size="32" font-weight="800">{gh["longest_streak"]}d</text>
-    <text x="608" y="109" fill="{TEXT}" font-family="{FONT_MONO}" font-size="10.5">Peak day: {gh["peak_count"]} commits</text>
-    <text x="608" y="126" fill="{DIM}" font-family="{FONT_MONO}" font-size="9.5">best output on {esc(fmt_short(gh["peak_date"]))}</text>
-  </g>
-
-  <!-- BOTTOM PANEL: 52-WEEK LIVE HEATMAP -->
-  <rect x="24" y="154" width="832" height="130" rx="11" fill="{CARD}" stroke="{BORDER_HI}" stroke-width="1"/>
-  <text x="42" y="173" fill="{MUTED}" font-family="{FONT_MONO}" font-size="10" font-weight="600">52-WEEK ACTIVITY PULSE</text>
-  <text x="838" y="173" text-anchor="end" fill="{DIM}" font-family="{FONT_MONO}" font-size="9.5">{esc(years_str)}</text>
-
-  <g clip-path="url(#hm-clip)">
-    {"".join(cells_svg)}
-    <rect x="-70" y="182" width="68" height="92" fill="url(#hm-scan)">
-      <animate attributeName="x" values="-70;860" dur="6.5s" repeatCount="indefinite"/>
-    </rect>
+    <text x="608" y="109" fill="{TEXT}" font-family="{FONT_MONO}" font-size="10.5">{gh["active_days"]} active days</text>
+    <text x="608" y="126" fill="{DIM}" font-family="{FONT_MONO}" font-size="9.5">sustained 12-month run</text>
   </g>
 </svg>
 """

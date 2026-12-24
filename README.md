@@ -10,10 +10,6 @@
 
 <a href="#github"><img src="./assets/nav/github.svg" alt="GitHub Activity" /></a>&nbsp;&nbsp;<a href="#projects"><img src="./assets/nav/projects.svg" alt="Projects" /></a>&nbsp;&nbsp;<a href="#competitive-programming"><img src="./assets/nav/cp.svg" alt="Competitive Programming" /></a>&nbsp;&nbsp;<a href="#quant"><img src="./assets/nav/quant.svg" alt="Quantitative" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav/skills.svg" alt="Skills" /></a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=RudraBhungaliya&label=PROFILE%20VISITS&color=0ea5e9&style=for-the-badge" alt="Profile Visits" />
-
 </div>
 
 ---
@@ -22,7 +18,7 @@
 
 <img src="./assets/headers/github.svg" alt="01 GitHub Activity & Streak" width="100%" />
 
-<img src="./assets/github-telemetry.svg" alt="GitHub Activity: Total Contributions, Current Streak, Longest Streak, and 52-Week Pulse" width="100%" />
+<img src="./assets/github-telemetry.svg" alt="GitHub Activity: Total Contributions, Current Streak, Longest Streak, and Active Days" width="100%" />
 
 ---
 
